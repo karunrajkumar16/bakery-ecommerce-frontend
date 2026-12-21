@@ -1,0 +1,479 @@
+/* ==========================================================================
+   Chocoladelight — Banza-Inspired Hero Section
+   Reference: https://www.eatbanza.com/ (image22.png in Untitled document.docx)
+   - Full-bleed sunlit matte pastel-pink tabletop
+   - Stacked ultra-bold condensed uppercase display headline (real bio tagline)
+   - Organic wavy ribbon "SHOP NOW >" CTA button
+   - Overhead white ceramic coupe plate showcasing REAL @chocoladelight photos
+     with crisp directional sunlight shadows, companion tasting saucers,
+     tiny cocoa/sprinkle crumbs, and folded berry linen napkin accent
+   - Iconic repeating wavy berry bottom trim
+   ========================================================================== */
+
+:root {
+  --hero-pink: #FAC2CA;
+  --hero-pink-light: #FCD2D8;
+  --hero-pink-deep: #F3A9B6;
+  --hero-berry: #C42A58;
+  --hero-berry-dark: #9B1E44;
+  --hero-berry-bright: #D63464;
+  --hero-cocoa: #4A1E10;
+  --hero-plate: #FFFFFF;
+  --hero-plate-rim: #F3E9E6;
+  --hero-font-condensed: 'Barlow Condensed', 'Fredoka', Impact, sans-serif;
+}
+
+.cd-hero {
+  position: relative;
+  width: 100%;
+  min-height: min(100svh, 860px);
+  display: flex;
+  align-items: center;
+  padding-top: calc(var(--cd-tile-h) + 52px);
+  padding-bottom: clamp(128px, 14vw, 190px);
+  background-color: var(--hero-pink);
+  /* Subtle sunlit matte tabletop lighting — mimics Banza's natural studio surface */
+  background-image:
+    radial-gradient(ellipse 68% 72% at 22% 28%, rgba(255, 240, 243, 0.52) 0%, rgba(255, 240, 243, 0) 68%),
+    radial-gradient(ellipse 52% 60% at 88% 82%, rgba(215, 118, 138, 0.24) 0%, rgba(215, 118, 138, 0) 70%),
+    radial-gradient(rgba(91, 40, 23, 0.032) 1px, transparent 1px),
+    radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px, 19px 19px;
+  background-position: 0 0, 0 0, 0 0, 9px 11px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.cd-hero__inner {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  max-width: 1400px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4.5vw, 60px);
+  display: grid;
+  grid-template-columns: minmax(290px, 0.92fr) minmax(320px, 1.08fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+}
+
+/* --------------------------------------------------------------------------
+   Left Column — Towering Banza-Style Stacked Headline + Wavy Ribbon CTA
+   -------------------------------------------------------------------------- */
+
+.cd-hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(22px, 2.8vw, 34px);
+  position: relative;
+  z-index: 5;
+}
+
+.cd-hero__title {
+  margin: 0;
+  font-family: var(--hero-font-condensed);
+  font-weight: 800;
+  font-size: clamp(3.35rem, 6.9vw, 6.1rem);
+  line-height: 0.91;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: var(--hero-berry);
+  /* Crisp subtle offset lift without looking blurry or dated */
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.cd-hero__title span {
+  display: block;
+}
+
+/* Signature Banza-style Wavy Organic Ribbon Button */
+.cd-wavy-cta {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(192px, 16vw, 224px);
+  height: clamp(64px, 5.2vw, 74px);
+  color: #FFFFFF;
+  font-family: var(--cd-font-display);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 1.15vw, 1.08rem);
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  background: transparent;
+  padding: 0;
+  filter: drop-shadow(0 6px 10px rgba(155, 30, 68, 0.24));
+  transition: transform 240ms var(--cd-bounce), filter 200ms var(--cd-smooth);
+}
+
+.cd-wavy-cta__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  color: var(--hero-berry);
+  transition: color 180ms var(--cd-smooth);
+}
+
+.cd-wavy-cta__label {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 2px;
+}
+
+.cd-wavy-cta__arrow {
+  width: 15px;
+  height: 15px;
+  transition: transform 220ms var(--cd-bounce);
+}
+
+.cd-wavy-cta:hover {
+  transform: translateY(-3px) rotate(-1.5deg) scale(1.03);
+  filter: drop-shadow(0 10px 16px rgba(155, 30, 68, 0.3));
+}
+
+.cd-wavy-cta:hover .cd-wavy-cta__bg {
+  color: var(--hero-berry-bright);
+}
+
+.cd-wavy-cta:hover .cd-wavy-cta__arrow {
+  transform: translateX(3px);
+}
+
+.cd-wavy-cta:active {
+  transform: translateY(1px) scale(0.98);
+  filter: drop-shadow(0 3px 6px rgba(155, 30, 68, 0.25));
+}
+
+/* --------------------------------------------------------------------------
+   Right Column — Overhead White Ceramic Plate (Real @chocoladelight Photos)
+   -------------------------------------------------------------------------- */
+
+.cd-hero__visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(320px, 44vw, 560px);
+}
+
+.cd-plate-stage {
+  position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Crisp matte white overhead coupe plate casting Banza's diagonal shadow */
+.cd-plate {
+  position: relative;
+  width: 90%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  padding: clamp(18px, 3vw, 30px);
+  background: radial-gradient(circle at 30% 25%, #FFFFFF 0%, #FDF9F8 68%, #EFE4E2 100%);
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    inset 0 8px 18px rgba(74, 30, 16, 0.08),
+    inset 0 -3px 10px rgba(255, 255, 255, 0.9),
+    /* Realistic natural upper-left sunlight casting diagonal shadow */
+    22px 26px 40px -10px rgba(109, 44, 62, 0.34),
+    8px 12px 16px -4px rgba(109, 44, 62, 0.2);
+  z-index: 3;
+  animation: cd-plate-settle 700ms var(--cd-smooth) both;
+}
+
+.cd-plate__well {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 5px 14px rgba(74, 30, 16, 0.16);
+}
+
+.cd-plate__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  display: block;
+  transform: scale(1.06);
+  transition: transform 600ms var(--cd-smooth);
+}
+
+.cd-plate:hover .cd-plate__img {
+  transform: scale(1.1);
+}
+
+/* Companion mini porcelain tasting dishes tucked cleanly beside the main plate */
+.cd-mini-dish {
+  position: absolute;
+  border-radius: 50%;
+  padding: 7px;
+  background: radial-gradient(circle at 30% 25%, #FFFFFF 0%, #F7EEEB 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.95);
+  box-shadow:
+    10px 14px 22px -6px rgba(109, 44, 62, 0.32),
+    3px 5px 8px -2px rgba(109, 44, 62, 0.18);
+  z-index: 4;
+  transition: transform 280ms var(--cd-bounce);
+}
+
+.cd-mini-dish:hover {
+  transform: translateY(-5px) scale(1.05);
+}
+
+.cd-mini-dish__well {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.cd-mini-dish__well img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Top-left mini saucer: Pastel pink & dark chocolate hearts */
+.cd-mini-dish--hearts {
+  width: clamp(92px, 11.5vw, 148px);
+  aspect-ratio: 1 / 1;
+  top: 2%;
+  left: -4%;
+  animation: cd-plate-settle 820ms var(--cd-smooth) 90ms both;
+}
+
+/* Bottom-right mini saucer: White-drizzled chocolate truffles */
+.cd-mini-dish--truffles {
+  width: clamp(86px, 10.5vw, 134px);
+  aspect-ratio: 1 / 1;
+  bottom: 4%;
+  right: -2%;
+  animation: cd-plate-settle 880ms var(--cd-smooth) 160ms both;
+}
+
+@keyframes cd-plate-settle {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Far-Right Folded Berry Linen Napkin Accent (echoes Banza's orange napkin)
+   -------------------------------------------------------------------------- */
+
+.cd-napkin {
+  position: absolute;
+  top: 24%;
+  right: clamp(-140px, -9vw, -85px);
+  width: clamp(160px, 17vw, 240px);
+  height: clamp(240px, 28vw, 390px);
+  border-radius: 22px;
+  background-color: var(--hero-berry);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.045) 0px,
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(74, 30, 16, 0.06) 0px,
+      rgba(74, 30, 16, 0.06) 1px,
+      transparent 1px,
+      transparent 5px
+    ),
+    linear-gradient(125deg, #D53666 0%, #C42A58 55%, #A32047 100%);
+  transform: rotate(-16deg);
+  box-shadow:
+    inset 10px 0 22px rgba(255, 255, 255, 0.14),
+    inset -12px 0 26px rgba(74, 30, 16, 0.25),
+    16px 24px 36px rgba(109, 44, 62, 0.28);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cd-napkin::after {
+  content: '';
+  position: absolute;
+  top: 26px;
+  bottom: 26px;
+  left: 22px;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Tiny Scattered Chocolate Shavings & Sprinkle Crumbs (Banza tabletop detail)
+   -------------------------------------------------------------------------- */
+
+.cd-crumbs {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cd-crumb {
+  position: absolute;
+  display: block;
+  border-radius: 3px;
+  box-shadow: 2px 3px 3px rgba(91, 40, 23, 0.22);
+}
+
+.cd-crumb--cocoa {
+  background: #5B2817;
+}
+
+.cd-crumb--dark {
+  background: #3B180C;
+}
+
+.cd-crumb--berry {
+  background: var(--hero-berry);
+  border-radius: 999px;
+}
+
+.cd-crumb--cream {
+  background: #FFF4E6;
+  border-radius: 999px;
+}
+
+.cd-crumb--pistachio {
+  background: #8EB268;
+  border-radius: 40% 60% 50% 45%;
+}
+
+/* --------------------------------------------------------------------------
+   Exact Honeybear-Style Curved Bottom Edge (true transparent clip, zero gap!)
+   -------------------------------------------------------------------------- */
+
+.cd-hero__clip-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.cd-curtain-pin > .cd-hero {
+  clip-path: url(#cd-hero-bottom-clip);
+  -webkit-clip-path: url(#cd-hero-bottom-clip);
+  margin: 0;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Layouts (Desktop -> Tablet -> Mobile)
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1120px) {
+  .cd-napkin {
+    right: -135px;
+    opacity: 0.9;
+  }
+}
+
+@media (max-width: 900px) {
+  .cd-hero {
+    min-height: auto;
+    padding-top: calc(var(--cd-tile-h) + 46px);
+    padding-bottom: clamp(118px, 18vw, 160px);
+  }
+
+  .cd-hero__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 38px;
+  }
+
+  .cd-hero__copy {
+    align-items: center;
+  }
+
+  .cd-hero__title {
+    font-size: clamp(3.1rem, 11vw, 4.6rem);
+  }
+
+  .cd-hero__visual {
+    min-height: auto;
+  }
+
+  .cd-plate-stage {
+    width: min(88vw, 410px);
+  }
+
+  .cd-mini-dish--hearts {
+    left: -2%;
+    top: -1%;
+  }
+
+  .cd-mini-dish--truffles {
+    right: -1%;
+    bottom: 0;
+  }
+
+  .cd-napkin {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .cd-hero {
+    padding-top: calc(var(--cd-tile-h) + 38px);
+    padding-bottom: 120px;
+  }
+
+  .cd-hero__inner {
+    padding-inline: 18px;
+    gap: 30px;
+  }
+
+  .cd-hero__title {
+    font-size: clamp(2.8rem, 13vw, 3.65rem);
+  }
+
+  .cd-wavy-cta {
+    width: 188px;
+    height: 60px;
+  }
+
+  .cd-plate-stage {
+    width: min(86vw, 320px);
+  }
+
+  .cd-plate {
+    padding: 14px;
+  }
+
+  .cd-crumb--hide-sm {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-plate,
+  .cd-mini-dish {
+    animation: none !important;
+  }
+}

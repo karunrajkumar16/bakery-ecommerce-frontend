@@ -1,0 +1,1725 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F06E92" />
+  <link rel="icon" href="assets/images/chocoladelight-logo-circle.png" type="image/png" />
+  <title>Chocoladelight</title>
+  <meta name="description"
+    content="Chocoladelight — Have your favorite homemade chocolates. Right here. Right now. Bombay based." />
+
+  <!-- Playful chunky rounded display fonts + condensed Banza hero headline -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Barlow+Condensed:wght@800;900&family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&family=Pacifico&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/intro.css" />
+  <link rel="stylesheet" href="css/brand-message.css" />
+  <link rel="stylesheet" href="css/categories.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/box-builder.css" />
+  <link rel="stylesheet" href="css/instagram.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/menu-overlay.css" />
+</head>
+
+<body class="is-intro-active">
+  <a class="skip-link" href="#main-nav">Skip to navigation</a>
+
+  <!-- =====================================================================
+       PINECONE BAKESHOP-INSPIRED BRAND INTRO ANIMATION
+       Hand-drawn cocoa & berry doodles + oversized animated typography
+       + real logo reveal + tagline -> scalloped curtain lift into homepage
+       ===================================================================== -->
+  <div class="cd-intro" id="cd-intro" role="region" aria-label="ChocoDelight brand introduction">
+    <!-- Scattered Hand-Drawn Confectionery Doodles -->
+    <div class="cd-intro__doodles" aria-hidden="true">
+      <!-- 1. Chocolate bar (top-left) -->
+      <span class="cd-doodle-item cd-d1">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M18 14 H52 C53 20 58 24 64 25 V66 H18 Z" fill="#F8E7CB" />
+          <path d="M18 43 L64 41 V66 H18 Z" fill="#F06E92" fill-opacity="0.28" />
+          <path d="M18 43 L25 38 L33 44 L41 37 L49 43 L57 38 L64 41" />
+          <line x1="33" y1="14" x2="33" y2="39" />
+          <line x1="48" y1="14" x2="48" y2="38" />
+          <line x1="18" y1="28" x2="54" y2="28" />
+          <circle cx="57" cy="17" r="2.2" fill="currentColor" stroke="none" />
+        </svg>
+      </span>
+
+      <!-- 2. "YUM!" wavy speech cloud (Pinecone "NICE" cloud nod) -->
+      <span class="cd-doodle-item cd-doodle-item--berry cd-d2">
+        <svg viewBox="0 0 88 52" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path
+            d="M14 28 C8 22 14 12 24 14 C29 6 44 6 49 13 C58 8 68 14 66 22 C76 23 78 35 68 38 C64 45 50 46 44 40 C35 47 21 43 19 36 C11 36 10 31 14 28 Z"
+            fill="#FFFFFF" />
+          <text x="41" y="31" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="14"
+            fill="currentColor" stroke="none">YUM!</text>
+        </svg>
+      </span>
+
+      <!-- 3. Coquette ribbon bow (top-center) -->
+      <span class="cd-doodle-item cd-doodle-item--berry cd-d3">
+        <svg viewBox="0 0 96 68" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M48 31 C34 10 10 12 12 28 C14 42 34 39 48 31 Z" fill="#FAC2CA" />
+          <path d="M48 31 C62 10 86 12 84 28 C82 42 62 39 48 31 Z" fill="#FAC2CA" />
+          <path d="M44 35 C37 46 31 54 22 61" />
+          <path d="M52 35 C59 46 65 54 74 61" />
+          <ellipse cx="48" cy="31" rx="7.5" ry="6.5" fill="#F06E92" />
+        </svg>
+      </span>
+
+      <!-- 4. Twin cherries (top-right-mid) -->
+      <span class="cd-doodle-item cd-d4">
+        <svg viewBox="0 0 76 76" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M26 48 C27 30 38 18 46 11" />
+          <path d="M50 51 C51 34 49 20 46 11" />
+          <path d="M46 12 C56 9 64 15 62 24 C53 26 46 21 46 12 Z" fill="#B8E2D0" />
+          <circle cx="24" cy="54" r="13" fill="#C42A58" />
+          <circle cx="51" cy="56" r="12" fill="#E0507B" />
+          <path d="M18 50 A6 6 0 0 1 23 46" stroke="#FFFFFF" stroke-width="2.2" />
+          <path d="M45 52 A5.5 5.5 0 0 1 50 48" stroke="#FFFFFF" stroke-width="2.2" />
+        </svg>
+      </span>
+
+      <!-- 5. Cute strawberry (top-right) -->
+      <span class="cd-doodle-item cd-d5">
+        <svg viewBox="0 0 76 80" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M38 19 C22 18 14 31 18 47 C22 61 32 70 38 71 C44 70 54 61 58 47 C62 31 54 18 38 19 Z"
+            fill="#F48AA7" />
+          <path d="M38 19 C32 10 24 12 21 20 C27 18 32 20 35 23 C36 20 38 20 38 19 Z" fill="#B8E2D0" />
+          <path d="M38 19 C44 10 52 12 55 20 C49 18 44 20 41 23 C40 20 38 20 38 19 Z" fill="#B8E2D0" />
+          <path d="M38 19 L38 10" />
+          <circle cx="29" cy="34" r="1.8" fill="currentColor" stroke="none" />
+          <circle cx="46" cy="34" r="1.8" fill="currentColor" stroke="none" />
+          <circle cx="38" cy="43" r="1.8" fill="currentColor" stroke="none" />
+          <circle cx="28" cy="49" r="1.8" fill="currentColor" stroke="none" />
+          <circle cx="47" cy="49" r="1.8" fill="currentColor" stroke="none" />
+          <circle cx="38" cy="58" r="1.8" fill="currentColor" stroke="none" />
+        </svg>
+      </span>
+
+      <!-- 6. Hand-drawn star (mid-left) -->
+      <span class="cd-doodle-item cd-doodle-item--pink cd-d6">
+        <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M30 6 L37 22 L54 24 L41 35 L45 52 L30 43 L15 52 L19 35 L6 24 L23 22 Z" fill="#FFF3CE" />
+        </svg>
+      </span>
+
+      <!-- 7. Hand-drawn puffy heart (mid-right) -->
+      <span class="cd-doodle-item cd-doodle-item--berry cd-d7">
+        <svg viewBox="0 0 64 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path
+            d="M32 51 C14 39 7 29 9 19 C11 10 21 7 28 13 C30 15 31.5 17 32 18.5 C32.5 17 34 15 36 13 C43 7 53 10 55 19 C57 29 50 39 32 51 Z"
+            fill="#FAC2CA" />
+          <path d="M17 19 C17 16 20 14 23 15" stroke="#FFFFFF" stroke-width="2.4" />
+        </svg>
+      </span>
+
+      <!-- 8. Strawberry dipped half in chocolate (bottom-left) -->
+      <span class="cd-doodle-item cd-d8">
+        <svg viewBox="0 0 76 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M38 19 C22 18 14 31 18 47 C22 61 32 70 38 71 C44 70 54 61 58 47 C62 31 54 18 38 19 Z"
+            fill="#F48AA7" />
+          <path d="M17 44 C24 50 30 39 38 45 C46 51 52 38 59 44 C56 59 44 70 38 71 C32 70 20 59 17 44 Z"
+            fill="#5B2817" />
+          <path d="M38 19 C31 10 23 12 21 20 C27 18 33 21 38 19 Z" fill="#B8E2D0" />
+          <path d="M38 19 C45 10 53 12 55 20 C49 18 43 21 38 19 Z" fill="#B8E2D0" />
+          <line x1="27" y1="53" x2="34" y2="57" stroke="#FFF8F2" stroke-width="2" />
+          <line x1="41" y1="59" x2="48" y2="54" stroke="#FFF8F2" stroke-width="2" />
+        </svg>
+      </span>
+
+      <!-- 9. Small bow (bottom-left-mid) -->
+      <span class="cd-doodle-item cd-doodle-item--pink cd-d9">
+        <svg viewBox="0 0 80 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M40 26 C28 9 10 11 11 25 C12 37 29 33 40 26 Z" fill="#FFFFFF" />
+          <path d="M40 26 C52 9 70 11 69 25 C68 37 51 33 40 26 Z" fill="#FFFFFF" />
+          <circle cx="40" cy="26" r="5.5" fill="#F06E92" />
+          <path d="M36 31 L27 48 M44 31 L53 48" />
+        </svg>
+      </span>
+
+      <!-- 10. "SWEET!" wavy cloud badge (bottom-center) -->
+      <span class="cd-doodle-item cd-d10">
+        <svg viewBox="0 0 104 56" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path
+            d="M14 29 C8 22 14 11 26 13 C33 5 49 6 54 13 C64 6 79 11 78 21 C88 22 90 35 79 39 C75 47 59 49 52 43 C42 49 26 46 22 38 C12 39 10 34 14 29 Z"
+            fill="#F8E7CB" />
+          <text x="48" y="32" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="13.5"
+            fill="currentColor" stroke="none">SWEET!</text>
+        </svg>
+      </span>
+
+      <!-- 11. Twin cherries outline (bottom-right-mid) -->
+      <span class="cd-doodle-item cd-doodle-item--berry cd-d11">
+        <svg viewBox="0 0 72 72" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M23 45 C25 27 36 14 43 10 M49 48 C49 31 47 18 43 10" />
+          <circle cx="22" cy="51" r="11" fill="#F48AA7" />
+          <circle cx="49" cy="54" r="10.5" fill="#C42A58" />
+        </svg>
+      </span>
+
+      <!-- 12. Chocolate bar unwrapped (bottom-right) -->
+      <span class="cd-doodle-item cd-d12">
+        <svg viewBox="0 0 82 82" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round">
+          <rect x="20" y="13" width="44" height="56" rx="6" fill="#7D4029" />
+          <rect x="27" y="20" width="12" height="10" rx="2" fill="#5B2817" stroke="none" />
+          <rect x="44" y="20" width="12" height="10" rx="2" fill="#5B2817" stroke="none" />
+          <rect x="27" y="34" width="12" height="10" rx="2" fill="#5B2817" stroke="none" />
+          <rect x="44" y="34" width="12" height="10" rx="2" fill="#5B2817" stroke="none" />
+          <path d="M18 49 L66 47 L66 66 C66 69 63 72 60 72 H24 C21 72 18 69 18 66 Z" fill="#F8E7CB" />
+          <path d="M18 49 L26 44 L34 50 L43 44 L51 49 L59 44 L66 47" />
+        </svg>
+      </span>
+
+      <!-- 13. Sparkle star (upper mid-left) -->
+      <span class="cd-doodle-item cd-doodle-item--berry cd-d13">
+        <svg viewBox="0 0 40 40" fill="currentColor">
+          <path
+            d="M20 2 C21.5 12.5 27.5 18.5 38 20 C27.5 21.5 21.5 27.5 20 38 C18.5 27.5 12.5 21.5 2 20 C12.5 18.5 18.5 12.5 20 2 Z" />
+        </svg>
+      </span>
+
+      <!-- 14. Tiny floating heart (lower mid-right) -->
+      <span class="cd-doodle-item cd-doodle-item--pink cd-d14">
+        <svg viewBox="0 0 40 38" fill="currentColor">
+          <path d="M20 34 C7 25 3 18 5 11 C7 5 14 4 18 8.5 L20 11 L22 8.5 C26 4 33 5 35 11 C37 18 33 25 20 34 Z" />
+        </svg>
+      </span>
+    </div>
+
+    <!-- Center Stage: Real Logo Reveal + Oversized Wordmark + Tagline -->
+    <div class="cd-intro__center">
+      <div class="cd-intro__logo-wrap">
+        <img src="assets/images/chocoladelight-logo-circle.png" alt="ChocoDelight" class="cd-intro__logo" width="207"
+          height="207" />
+      </div>
+
+      <h2 class="cd-intro__wordmark" aria-label="ChocoDelight">
+        <span class="ch" style="--i:0; --r:-3deg">C</span>
+        <span class="ch" style="--i:1; --r:2deg">h</span>
+        <span class="ch" style="--i:2; --r:-2deg">o</span>
+        <span class="ch" style="--i:3; --r:3deg">c</span>
+        <span class="ch" style="--i:4; --r:-2deg">o</span>
+        <span class="ch ch--berry" style="--i:5; --r:2deg">D</span>
+        <span class="ch ch--berry" style="--i:6; --r:-3deg">e</span>
+        <span class="ch ch--berry" style="--i:7; --r:2deg">l</span>
+        <span class="ch ch--berry" style="--i:8; --r:-2deg">i</span>
+        <span class="ch ch--berry" style="--i:9; --r:3deg">g</span>
+        <span class="ch ch--berry" style="--i:10; --r:-2deg">h</span>
+        <span class="ch ch--berry" style="--i:11; --r:2deg">t</span>
+      </h2>
+
+      <p class="cd-intro__tagline">
+        &ldquo;A little sweetness. A whole lot of happiness.&rdquo;
+      </p>
+
+      <span class="cd-intro__sub">Homemade in Bombay &middot; @chocoladelight</span>
+    </div>
+
+    <button type="button" class="cd-intro__skip" id="cd-intro-skip">
+      Skip &rarr;
+    </button>
+
+    <!-- Scalloped bakery-awning bottom edge -->
+    <div class="cd-intro__scallop" aria-hidden="true"></div>
+  </div>
+
+  <!-- =====================================================================
+       PARTAKE FOODS-INSPIRED NAVBAR — TAILORED TO CHOCOLADELIGHT
+       Source brand details & real logo from Untitled document.docx
+       @chocoladelight · Bombay-based homemade chocolates by Sonal
+       ===================================================================== -->
+  <header class="cd-header" id="site-header" role="banner">
+    <nav class="cd-nav" id="main-nav" aria-label="Primary navigation">
+
+      <!-- Left Cluster: Real Chocoladelight Logo Tile + Chunky Menu Button -->
+      <div class="cd-nav__group cd-nav__group--left">
+        <a href="#home" class="cd-sticker cd-logo-tile" aria-label="Chocoladelight home">
+          <img src="assets/images/chocoladelight-wordmark.png" alt="Chocoladelight" class="cd-logo-tile__img"
+            width="198" height="94" />
+        </a>
+
+        <button type="button" class="cd-sticker cd-btn cd-btn--icon cd-menu-btn" id="menu-toggle"
+          aria-label="Open full navigation menu" aria-expanded="false" aria-controls="cd-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            aria-hidden="true">
+            <line x1="4" y1="6.5" x2="20" y2="6.5" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17.5" x2="20" y2="17.5" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Right Cluster: [SHOP] [CUSTOM BOX] [SEARCH] [BAG] -->
+      <div class="cd-nav__group cd-nav__group--right">
+        <div class="cd-dropdown-wrap cd-hide-mobile">
+          <button type="button" class="cd-sticker cd-btn cd-btn--text" id="shop-toggle" aria-expanded="false"
+            aria-haspopup="true" aria-controls="shop-dropdown">
+            Shop
+          </button>
+
+          <!-- Real @chocoladelight product categories from reference doc -->
+          <ul class="cd-dropdown" id="shop-dropdown" aria-label="Shop categories">
+            <li>
+              <a href="#bars" class="cd-dropdown__link">
+                <span class="cd-dropdown__title">Chocolate Bars</span>
+                <span class="cd-dropdown__sub">Kunafa, nutty almond &amp; dry-fruit</span>
+              </a>
+            </li>
+            <li>
+              <a href="#hearts" class="cd-dropdown__link">
+                <span class="cd-dropdown__title">Hearts &amp; Smash Hearts</span>
+                <span class="cd-dropdown__sub">Personalized birthday &amp; gift shells</span>
+              </a>
+            </li>
+            <li>
+              <a href="#truffles" class="cd-dropdown__link">
+                <span class="cd-dropdown__title">Truffles &amp; Cups</span>
+                <span class="cd-dropdown__sub">Oreo, KitKat, rose &amp; butterscotch</span>
+              </a>
+            </li>
+            <li>
+              <a href="#festive" class="cd-dropdown__link">
+                <span class="cd-dropdown__title">Festive Specials</span>
+                <span class="cd-dropdown__sub">Modaks, Diwali &amp; Rakhi hampers</span>
+              </a>
+            </li>
+            <li>
+              <a href="#jars" class="cd-dropdown__link">
+                <span class="cd-dropdown__title">Gift Jars &amp; Dipped Berries</span>
+                <span class="cd-dropdown__sub">Handmade with love in Bombay</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="#custom-box" class="cd-sticker cd-btn cd-btn--text cd-hide-tablet">
+          Custom Box
+        </a>
+
+        <button type="button" class="cd-sticker cd-btn cd-btn--icon" id="search-toggle"
+          aria-label="Search Chocoladelight" aria-expanded="false" aria-controls="cd-search-panel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.9" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <line x1="20" y1="20" x2="15.8" y2="15.8" />
+          </svg>
+        </button>
+
+        <button type="button" class="cd-sticker cd-btn cd-btn--icon cd-bag-btn" id="cart-toggle"
+          aria-label="Open chocolate bag, 0 items" aria-expanded="false" aria-controls="cd-cart-drawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M5.5 8.5h13l1 11.2a1.3 1.3 0 0 1-1.3 1.4H5.8a1.3 1.3 0 0 1-1.3-1.4l1-11.2Z" />
+            <path d="M8.8 8.5V6.6a3.2 3.2 0 0 1 6.4 0v1.9" />
+          </svg>
+          <span class="cd-bag-count" id="bag-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Shared Backdrop -->
+  <div class="cd-backdrop" id="cd-backdrop" aria-hidden="true"></div>
+
+  <!-- Full Slide-Out Menu Drawer (Partake-style chunky hamburger menu) -->
+  <aside class="cd-drawer cd-drawer--left" id="cd-drawer" role="dialog" aria-modal="true"
+    aria-label="Chocoladelight navigation menu" aria-hidden="true">
+    <div class="cd-drawer__head">
+      <div class="cd-drawer__brand">
+        <img src="assets/images/chocoladelight-logo-circle.png" alt="Chocoladelight" class="cd-drawer__logo" width="44"
+          height="44" />
+        <div>
+          <p class="cd-drawer__brand-name">Chocoladelight</p>
+          <p class="cd-drawer__brand-sub">Homemade in Bombay &middot; by Sonal</p>
+        </div>
+      </div>
+
+      <button type="button" class="cd-sticker cd-btn cd-btn--icon cd-btn--sm" id="menu-close"
+        aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+          aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cd-drawer__body">
+      <p class="cd-drawer__tagline">
+        &ldquo;Have your favorite homemade chocolates. Right here. Right now.&rdquo;
+      </p>
+
+      <div class="cd-drawer__section">
+        <button type="button" class="cd-drawer__item cd-drawer__item--accent" id="drawer-products-toggle"
+          aria-expanded="true" aria-controls="drawer-products-list">
+          <span>Shop All Flavors</span>
+          <svg class="cd-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 7.5L10 12.5L15 7.5" />
+          </svg>
+        </button>
+
+        <ul class="cd-drawer__sublist" id="drawer-products-list">
+          <li><a href="#bars">Chocolate Bars &amp; Kunafa</a></li>
+          <li><a href="#hearts">Heart Assortments &amp; Smash Hearts</a></li>
+          <li><a href="#truffles">Truffles &amp; Chocolate Cups</a></li>
+          <li><a href="#festive">Festive Modaks, Diwali &amp; Rakhi</a></li>
+          <li><a href="#jars">Gift Jars &amp; Dipped Strawberries</a></li>
+        </ul>
+      </div>
+
+      <a href="#custom-box" class="cd-drawer__item">
+        <span>Create Your Own Box</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="#menu-card" class="cd-drawer__item">
+        <span>Menu Card</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="#about" class="cd-drawer__item">
+        <span>About Us</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="#customer-diaries" class="cd-drawer__item">
+        <span>Customer Diaries</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+      <a href="#contact" class="cd-drawer__item">
+        <span>Contact</span>
+        <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="cd-drawer__foot">
+      <a href="https://www.instagram.com/chocoladelight/" target="_blank" rel="noopener noreferrer"
+        class="cd-sticker cd-ig-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+        </svg>
+        <span>@chocoladelight</span>
+      </a>
+      <span class="cd-drawer__stat">1.1K+ Followers &middot; All Flavors</span>
+    </div>
+  </aside>
+
+  <!-- Search Overlay Panel -->
+  <section class="cd-search-panel" id="cd-search-panel" role="dialog" aria-modal="true"
+    aria-label="Search Chocoladelight" aria-hidden="true">
+    <div class="cd-search-inner">
+      <form class="cd-search-form" id="cd-search-form" role="search">
+        <label for="cd-search-input" class="sr-only">Search chocolates</label>
+        <input type="search" id="cd-search-input" class="cd-search-input"
+          placeholder="Search kunafa bar, modaks, smash heart, truffles..." />
+        <button type="submit" class="cd-sticker cd-btn cd-btn--text">Find</button>
+        <button type="button" class="cd-sticker cd-btn cd-btn--icon cd-btn--sm" id="search-close"
+          aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+            aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </form>
+
+      <div class="cd-search-tags">
+        <span class="cd-search-tags__label">Popular:</span>
+        <button type="button" class="cd-tag" data-query="Kunafa Bar">Kunafa Bar</button>
+        <button type="button" class="cd-tag" data-query="Smash Heart">Smash Heart</button>
+        <button type="button" class="cd-tag" data-query="Modaks">Modaks</button>
+        <button type="button" class="cd-tag" data-query="Truffles">Truffles</button>
+        <button type="button" class="cd-tag" data-query="Rakhi Hamper">Rakhi Hamper</button>
+        <button type="button" class="cd-tag" data-query="Dipped Strawberries">Dipped Strawberries</button>
+      </div>
+      <p class="cd-search-status" id="cd-search-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="cd-drawer cd-drawer--right" id="cd-cart-drawer" role="dialog" aria-modal="true"
+    aria-label="Your chocolate bag" aria-hidden="true">
+    <div class="cd-drawer__head">
+      <h2 class="cd-drawer__title">Your Bag</h2>
+      <button type="button" class="cd-sticker cd-btn cd-btn--icon cd-btn--sm" id="cart-close"
+        aria-label="Close shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+          aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="cd-cart-items" id="cd-cart-items" hidden></div>
+
+    <div class="cd-cart-empty">
+      <img src="assets/images/chocoladelight-logo-circle.png" alt="" class="cd-cart-empty__badge" width="84"
+        height="84" />
+      <p class="cd-cart-empty__title">Your bag is empty</p>
+      <p class="cd-cart-empty__copy">
+        Fresh homemade chocolates &amp; custom hampers made to order in Bombay.
+      </p>
+      <a href="#custom-box" class="cd-sticker cd-btn cd-btn--text">
+        Build Your Box
+      </a>
+    </div>
+
+    <div class="cd-drawer__foot">
+      <div class="cd-cart-subtotal" id="cd-cart-subtotal-wrap" hidden style="width: 100%;">
+        <span>Subtotal</span>
+        <span id="cd-cart-subtotal">&#8377;0</span>
+      </div>
+      <span>@chocoladelight &middot; Custom hampers available</span>
+    </div>
+  </aside>
+
+  <!-- =====================================================================
+       BANZA-INSPIRED HERO SECTION (eatbanza.com · image22.png)
+       Tailored to Chocoladelight using REAL @chocoladelight product photos
+       ===================================================================== -->
+  <main id="home">
+    <!-- Layered Scroll-Driven Curtain Wipe Stage:
+         Hero sits on top (higher z-index, translates upward -100% on scroll)
+         Message stays stationary underneath (sticky lower z-index) -->
+    <div class="cd-curtain-stage" id="cd-curtain-stage">
+      <div class="cd-curtain-pin">
+        <section class="cd-hero" aria-label="Chocoladelight hero">
+      <!-- Subtle scattered chocolate shavings, pistachio & sprinkle crumbs -->
+      <div class="cd-crumbs" aria-hidden="true">
+        <span class="cd-crumb cd-crumb--cocoa"
+          style="top: 28%; left: 36%; width: 7px; height: 5px; transform: rotate(22deg);"></span>
+        <span class="cd-crumb cd-crumb--pistachio cd-crumb--hide-sm"
+          style="top: 39%; left: 41%; width: 8px; height: 5px; transform: rotate(-18deg);"></span>
+        <span class="cd-crumb cd-crumb--berry"
+          style="top: 63%; left: 34%; width: 10px; height: 4px; transform: rotate(36deg);"></span>
+        <span class="cd-crumb cd-crumb--dark cd-crumb--hide-sm"
+          style="top: 52%; left: 45%; width: 6px; height: 6px; transform: rotate(12deg);"></span>
+        <span class="cd-crumb cd-crumb--cream cd-crumb--hide-sm"
+          style="top: 76%; left: 48%; width: 9px; height: 4px; transform: rotate(-28deg);"></span>
+        <span class="cd-crumb cd-crumb--cocoa cd-crumb--hide-sm"
+          style="top: 19%; left: 53%; width: 6px; height: 4px; transform: rotate(45deg);"></span>
+        <span class="cd-crumb cd-crumb--berry cd-crumb--hide-sm"
+          style="top: 84%; left: 66%; width: 8px; height: 4px; transform: rotate(14deg);"></span>
+        <span class="cd-crumb cd-crumb--pistachio cd-crumb--hide-sm"
+          style="top: 18%; left: 79%; width: 7px; height: 5px; transform: rotate(-32deg);"></span>
+        <span class="cd-crumb cd-crumb--dark cd-crumb--hide-sm"
+          style="top: 74%; left: 86%; width: 6px; height: 5px; transform: rotate(28deg);"></span>
+        <span class="cd-crumb cd-crumb--cream"
+          style="top: 22%; left: 9%; width: 8px; height: 4px; transform: rotate(-14deg);"></span>
+        <span class="cd-crumb cd-crumb--cocoa"
+          style="top: 82%; left: 22%; width: 6px; height: 4px; transform: rotate(35deg);"></span>
+      </div>
+
+      <!-- Folded berry linen napkin accent on far right (echoes Banza's napkin) -->
+      <div class="cd-napkin" aria-hidden="true"></div>
+
+      <div class="cd-hero__inner">
+        <!-- Left Column: Stacked Bold Condensed Headline + Wavy Ribbon CTA -->
+        <div class="cd-hero__copy">
+          <h1 class="cd-hero__title">
+            <span>Homemade</span>
+            <span>Chocolates.</span>
+            <span>Right Here.</span>
+            <span>Right Now.</span>
+          </h1>
+
+          <a href="#shop" class="cd-wavy-cta">
+            <svg class="cd-wavy-cta__bg" viewBox="0 0 220 74" preserveAspectRatio="none" aria-hidden="true">
+              <path
+                d="M12,15 C34,2 56,22 82,11 C108,0 132,20 158,10 C180,2 198,10 212,16 C218,32 216,47 209,62 C188,73 166,54 140,65 C114,76 90,56 64,67 C42,76 22,68 9,59 C2,42 3,28 12,15 Z"
+                fill="currentColor" />
+            </svg>
+            <span class="cd-wavy-cta__label">
+              <span>Shop Now</span>
+              <svg class="cd-wavy-cta__arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.8"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 3.5L10.5 8L6 12.5" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Right Column: Overhead White Ceramic Plate with REAL Chocoladelight Photos -->
+        <div class="cd-hero__visual">
+          <div class="cd-plate-stage">
+            <!-- Primary Overhead Plate: Almond, Cashew & Pistachio Mendiants -->
+            <div class="cd-plate">
+              <div class="cd-plate__well">
+                <img src="assets/images/hero-mendiants.png"
+                  alt="Homemade dark chocolate mendiants topped with almonds, cashews and crushed pistachios by Chocoladelight"
+                  class="cd-plate__img" width="374" height="374" />
+              </div>
+            </div>
+
+            <!-- Companion Mini Saucer: Pastel-Pink & Dark Chocolate Hearts -->
+            <div class="cd-mini-dish cd-mini-dish--hearts" aria-hidden="true">
+              <div class="cd-mini-dish__well">
+                <img src="assets/images/hero-pink-hearts.png" alt="" width="374" height="340" />
+              </div>
+            </div>
+
+            <!-- Companion Mini Saucer: White-Drizzled Chocolate Truffles -->
+            <div class="cd-mini-dish cd-mini-dish--truffles" aria-hidden="true">
+              <div class="cd-mini-dish__well">
+                <img src="assets/images/hero-truffles.png" alt="" width="374" height="374" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle bouncing scroll cue arrow (Pinecone Frame 1 invitation) -->
+      <a href="#brand-message" class="cd-hero__scroll-cue" aria-label="Scroll to brand message">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="5" x2="12" y2="19" />
+          <polyline points="6 13 12 19 18 13" />
+        </svg>
+      </a>
+
+      <!-- Exact Honeybear-style bottom curve clipPath applied directly to .cd-hero
+           so everything below the curve is transparent (zero white strip during scroll!) -->
+      <svg class="cd-hero__clip-defs" width="0" height="0" aria-hidden="true">
+        <defs>
+          <clipPath id="cd-hero-bottom-clip" clipPathUnits="objectBoundingBox">
+            <path d="M -0.01,-0.01 L 1.01,-0.01 L 1.01,0.928 C 0.9806,0.942 0.95,0.964 0.8924,0.96 C 0.7882,0.952 0.684,0.872 0.5917,0.864 C 0.5264,0.858 0.4618,0.882 0.3646,0.924 C 0.2465,0.974 0.125,0.988 -0.01,0.968 Z" />
+          </clipPath>
+        </defs>
+      </svg>
+    </section>
+
+    <!-- ===================================================================
+         HONEYBEAR-INSPIRED LIGHT BRAND MESSAGE SECTION
+         Crisp white canvas, soft organic blush & peach blobs, bold + script
+         brand message, and scattered chocolate, candy & cookie illustrations
+         =================================================================== -->
+    <section class="cd-message" id="brand-message" aria-label="Our brand message">
+      <!-- Oversized organic pastel background blobs (Honeybear reference) -->
+      <div class="cd-msg-blobs" aria-hidden="true">
+        <svg class="cd-msg-blob cd-msg-blob--left" viewBox="0 0 420 520" fill="none">
+          <path d="M-30,40 C120,10 270,70 330,185 C390,300 325,435 190,468 C75,496 -10,455 -40,410 Z" fill="#FCD8CE" />
+        </svg>
+        <svg class="cd-msg-blob cd-msg-blob--right" viewBox="0 0 420 520" fill="none">
+          <path d="M450,80 C310,35 150,75 95,195 C40,315 95,435 230,468 C330,492 415,465 450,425 Z" fill="#F8D2DF" />
+        </svg>
+      </div>
+
+      <!-- Scattered Cute Chocolate, Candy & Cookie Illustrations -->
+      <div class="cd-msg-illustrations" aria-hidden="true">
+        <!-- 1. Chocolate bar (top-left) -->
+        <span class="cd-msg-ill cd-msg-ill--bar" data-depth="0.9">
+          <svg viewBox="0 0 110 110" fill="none" stroke="#5B2817" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="26" y="14" width="58" height="80" rx="9" fill="#8B4830" />
+            <rect x="34" y="22" width="17" height="15" rx="3" fill="#632E1C" stroke="none" />
+            <rect x="59" y="22" width="17" height="15" rx="3" fill="#632E1C" stroke="none" />
+            <rect x="34" y="42" width="17" height="15" rx="3" fill="#632E1C" stroke="none" />
+            <rect x="59" y="42" width="17" height="15" rx="3" fill="#632E1C" stroke="none" />
+            <path d="M23 61 L87 58 L87 86 C87 91 83 95 78 95 H32 C27 95 23 91 23 86 Z" fill="#F8E7CB" />
+            <path d="M23 61 L35 54 L47 62 L59 54 L71 61 L87 58" />
+            <circle cx="42" cy="76" r="2.6" fill="#E05A80" stroke="none" />
+            <circle cx="66" cy="79" r="2.2" fill="#E05A80" stroke="none" />
+          </svg>
+        </span>
+
+        <!-- 2. Wrapped Candy (upper-right — nods to real Chocoladelight logo icon!) -->
+        <span class="cd-msg-ill cd-msg-ill--candy" data-depth="-0.8">
+          <svg viewBox="0 0 120 76" fill="none" stroke="#5B2817" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M28 38 L10 22 L15 38 L10 54 Z" fill="#F7B1C4" />
+            <path d="M92 38 L110 22 L105 38 L110 54 Z" fill="#F7B1C4" />
+            <rect x="28" y="18" width="64" height="40" rx="20" fill="#FFFFFF" />
+            <path d="M40 20 C46 32 42 46 38 56" stroke="#F06E92" stroke-width="5" />
+            <path d="M58 18 C64 31 60 45 56 58" stroke="#F06E92" stroke-width="5" />
+            <path d="M76 20 C81 32 78 46 74 56" stroke="#F06E92" stroke-width="5" />
+            <rect x="28" y="18" width="64" height="40" rx="20" />
+            <path d="M42 26 A14 14 0 0 1 56 24" stroke="#FFFFFF" stroke-width="3.2" />
+          </svg>
+        </span>
+
+        <!-- 3. Chocolate Chip Cookie (lower-left) -->
+        <span class="cd-msg-ill cd-msg-ill--cookie" data-depth="1.1">
+          <svg viewBox="0 0 104 104" fill="none" stroke="#5B2817" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M52 12 C73 11 91 28 92 50 C93 74 75 91 52 92 C29 93 11 76 12 52 C13 28 31 13 52 12 Z"
+              fill="#F5D3A4" />
+            <circle cx="36" cy="36" r="5.5" fill="#5B2817" stroke="none" />
+            <circle cx="62" cy="31" r="4.8" fill="#5B2817" stroke="none" />
+            <circle cx="48" cy="54" r="6" fill="#6E331F" stroke="none" />
+            <circle cx="71" cy="58" r="5" fill="#5B2817" stroke="none" />
+            <circle cx="32" cy="66" r="4.5" fill="#6E331F" stroke="none" />
+            <circle cx="56" cy="75" r="4.8" fill="#5B2817" stroke="none" />
+            <path d="M32 24 C38 20 45 19 52 19" stroke="#FFF8EC" stroke-width="3" />
+          </svg>
+        </span>
+
+        <!-- 4. Frosted Heart Bonbon (mid-right) -->
+        <span class="cd-msg-ill cd-msg-ill--bonbon" data-depth="-1.0">
+          <svg viewBox="0 0 92 88" fill="none" stroke="#5B2817" stroke-width="3" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path
+              d="M46 74 C21 56 11 42 14 27 C17 14 31 10 41 19 C43 21 45 24 46 26 C47 24 49 21 51 19 C61 10 75 14 78 27 C81 42 71 56 46 74 Z"
+              fill="#F48AA7" />
+            <path d="M22 33 C30 22 42 36 52 27 C60 20 68 25 74 34" stroke="#FFF8F2" stroke-width="4" />
+            <circle cx="34" cy="44" r="2.8" fill="#FFF8F2" stroke="none" />
+            <circle cx="58" cy="42" r="2.4" fill="#FBE6A2" stroke="none" />
+            <circle cx="46" cy="56" r="2.6" fill="#B8E2D0" stroke="none" />
+          </svg>
+        </span>
+
+        <!-- 5. Drizzled Chocolate Cookie (bottom-right) -->
+        <span class="cd-msg-ill cd-msg-ill--choco-cookie" data-depth="0.75">
+          <svg viewBox="0 0 90 90" fill="none" stroke="#5B2817" stroke-width="2.8" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="45" cy="45" r="32" fill="#7D4029" />
+            <path d="M19 42 C29 34 36 48 46 40 C56 32 63 46 75 39" stroke="#F8E7CB" stroke-width="4" />
+            <path d="M24 56 C35 49 46 61 58 52 C65 47 70 51 74 54" stroke="#F06E92" stroke-width="3.2" />
+            <circle cx="33" cy="28" r="2.8" fill="#F8E7CB" stroke="none" />
+            <circle cx="57" cy="26" r="2.5" fill="#F7B1C4" stroke="none" />
+          </svg>
+        </span>
+
+        <!-- 6. Delicate Sparkles & Pastel Sprinkles -->
+        <span class="cd-msg-spark cd-msg-spark--1" data-depth="0.5">
+          <svg viewBox="0 0 32 32" fill="#F06E92">
+            <path
+              d="M16 1 C17.4 9.5 22.5 14.6 31 16 C22.5 17.4 17.4 22.5 16 31 C14.6 22.5 9.5 17.4 1 16 C9.5 14.6 14.6 9.5 16 1 Z" />
+          </svg>
+        </span>
+        <span class="cd-msg-spark cd-msg-spark--2" data-depth="-0.6">
+          <svg viewBox="0 0 32 32" fill="#E8A87C">
+            <path
+              d="M16 1 C17.4 9.5 22.5 14.6 31 16 C22.5 17.4 17.4 22.5 16 31 C14.6 22.5 9.5 17.4 1 16 C9.5 14.6 14.6 9.5 16 1 Z" />
+          </svg>
+        </span>
+        <span class="cd-msg-sprinkle cd-msg-sprinkle--1"></span>
+        <span class="cd-msg-sprinkle cd-msg-sprinkle--2"></span>
+        <span class="cd-msg-sprinkle cd-msg-sprinkle--3"></span>
+        <span class="cd-msg-sprinkle cd-msg-sprinkle--4"></span>
+      </div>
+
+      <!-- Centered Bold + Script Playful Brand Message (Honeybear style) -->
+      <div class="cd-message__body">
+        <div class="cd-message__pill">
+          <img src="assets/images/chocoladelight-logo-circle.png" alt="" width="28" height="28" />
+          <span>Homemade in Bombay</span>
+        </div>
+
+        <h2 class="cd-message__quote">
+          <span class="cd-message__line">“Handcrafted</span>
+          <span class="cd-message__line cd-message__script">Sweetness</span>
+          <span class="cd-message__line">Made with</span>
+          <span class="cd-message__line cd-message__script">Pure Love</span>
+          <span class="cd-message__line">in Every Bite”</span>
+        </h2>
+
+        <p class="cd-message__sub">
+          Small-batch chocolates, truffles &amp; custom gift boxes &mdash; freshly made to order at
+          <strong>@chocoladelight</strong>.
+        </p>
+      </div>
+
+      <!-- Soft seamless organic bottom wave into blush-cream -->
+      <svg class="cd-message__bottom-wave" viewBox="0 0 1440 96" preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0,48 C240,94 490,8 780,44 C1060,78 1280,24 1440,52 L1440,96 L0,96 Z" fill="#FEF3F6" />
+      </svg>
+    </section>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         THE LIL WHISK-INSPIRED PRODUCT CATEGORIES SECTION
+         Large rounded side-by-side image cards using REAL @chocoladelight
+         product photos with signature bottom-left white pill labels
+         =================================================================== -->
+    <section class="cd-categories" id="shop" aria-label="Product categories">
+      <div class="cd-categories__inner">
+        <div class="cd-categories__head">
+          <span class="cd-categories__eyebrow">Shop by Category</span>
+          <h2 class="cd-categories__title">
+            Pick Your Sweet <em>Obsession</em>
+          </h2>
+          <p class="cd-categories__sub">
+            From nutty handmade bars to pastel smash hearts &amp; festive Bombay hampers.
+          </p>
+        </div>
+
+        <div class="cd-cat-grid" id="categories">
+          <!-- Card 1: Signature Bars & Barks -->
+          <a href="#bars" class="cd-cat-card" id="bars">
+            <img src="assets/images/products/nutty-bars-flatlay.png"
+              alt="Assorted handmade nutty and dry-fruit chocolate bars by Chocoladelight" class="cd-cat-card__img"
+              width="372" height="470" loading="lazy" />
+            <span class="cd-cat-card__spark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C13 7.8 16.2 11 22 12C16.2 13 13 16.2 12 22C11 16.2 7.8 13 2 12C7.8 11 11 7.8 12 2Z" />
+              </svg>
+            </span>
+            <span class="cd-cat-card__label">
+              <span>Signature Bars</span>
+              <span class="cd-cat-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </span>
+          </a>
+
+          <!-- Card 2: Truffles & Bites -->
+          <a href="#truffles" class="cd-cat-card" id="truffles">
+            <img src="assets/images/products/berry-cream-truffle.png"
+              alt="Dark chocolate truffle filled with creamy pink berry mousse" class="cd-cat-card__img" width="372"
+              height="450" loading="lazy" />
+            <span class="cd-cat-card__spark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C13 7.8 16.2 11 22 12C16.2 13 13 16.2 12 22C11 16.2 7.8 13 2 12C7.8 11 11 7.8 12 2Z" />
+              </svg>
+            </span>
+            <span class="cd-cat-card__label">
+              <span>Truffles &amp; Bites</span>
+              <span class="cd-cat-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </span>
+          </a>
+
+          <!-- Card 3: Hearts & Smash Hearts -->
+          <a href="#hearts" class="cd-cat-card" id="hearts">
+            <img src="assets/images/products/pink-geo-hearts.png"
+              alt="Pastel pink geometric chocolates dusted with sugar pearls" class="cd-cat-card__img" width="324"
+              height="390" loading="lazy" />
+            <span class="cd-cat-card__spark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C13 7.8 16.2 11 22 12C16.2 13 13 16.2 12 22C11 16.2 7.8 13 2 12C7.8 11 11 7.8 12 2Z" />
+              </svg>
+            </span>
+            <span class="cd-cat-card__label">
+              <span>Smash Hearts</span>
+              <span class="cd-cat-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </span>
+          </a>
+
+          <!-- Card 4: Festive Specials & Gifting -->
+          <a href="#festive" class="cd-cat-card" id="festive">
+            <img src="assets/images/products/dipped-strawberries.png"
+              alt="White and dark chocolate dipped strawberries wrapped with a satin ribbon" class="cd-cat-card__img"
+              width="326" height="475" loading="lazy" />
+            <span class="cd-cat-card__spark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C13 7.8 16.2 11 22 12C16.2 13 13 16.2 12 22C11 16.2 7.8 13 2 12C7.8 11 11 7.8 12 2Z" />
+              </svg>
+            </span>
+            <span class="cd-cat-card__label">
+              <span>Festive Gifting</span>
+              <span class="cd-cat-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 8h10M9 4l4 4-4 4" />
+                </svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Soft seamless organic bottom wave into clean white for the next section -->
+      <svg class="cd-categories__wave" viewBox="0 0 1440 76" preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0,42 C260,8 520,70 820,34 C1090,2 1290,54 1440,30 L1440,76 L0,76 Z" fill="#FFFFFF" />
+      </svg>
+    </section>
+
+    <!-- ===================================================================
+         PINECONE BAKESHOP-INSPIRED ABOUT US / OUR STORY SECTION
+         Left tilted pastel story card overlapping a large organic wavy-framed
+         real @chocoladelight photograph — warm, personal, zero hours/addresses
+         =================================================================== -->
+    <section class="cd-about" id="about" aria-label="About ChocoDelight">
+      <!-- Subtle faded sketchbook doodles in outer margins -->
+      <div class="cd-about__doodles" aria-hidden="true">
+        <svg class="cd-about__doodle cd-about__doodle--tl" viewBox="0 0 80 80" fill="none" stroke="currentColor"
+          stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 14 H52 C53 20 58 24 64 25 V66 H18 Z" />
+          <line x1="33" y1="14" x2="33" y2="39" />
+          <line x1="48" y1="14" x2="48" y2="38" />
+          <line x1="18" y1="28" x2="54" y2="28" />
+          <path d="M18 43 L25 38 L33 44 L41 37 L49 43 L57 38 L64 41" />
+        </svg>
+        <svg class="cd-about__doodle cd-about__doodle--tr" viewBox="0 0 64 60" fill="none" stroke="currentColor"
+          stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M32 51 C14 39 7 29 9 19 C11 10 21 7 28 13 C30 15 31.5 17 32 18.5 C32.5 17 34 15 36 13 C43 7 53 10 55 19 C57 29 50 39 32 51 Z" />
+        </svg>
+        <svg class="cd-about__doodle cd-about__doodle--br" viewBox="0 0 110 70" fill="none" stroke="currentColor"
+          stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M26 35 L10 21 L14 35 L10 49 Z" />
+          <path d="M84 35 L100 21 L96 35 L100 49 Z" />
+          <rect x="26" y="17" width="58" height="36" rx="18" />
+          <path d="M40 19 C45 30 42 42 38 51" />
+          <path d="M56 17 C61 29 58 43 54 53" />
+          <path d="M72 19 C77 30 74 42 70 51" />
+        </svg>
+      </div>
+
+      <div class="cd-about__inner">
+        <!-- Left: Gently Tilted Pastel Stationery Story Card -->
+        <article class="cd-story-card">
+          <div class="cd-story-card__logo">
+            <img src="assets/images/chocoladelight-logo-circle.png" alt="ChocoDelight" width="78" height="78" />
+          </div>
+
+          <h2 class="cd-story-card__heading">Our Story</h2>
+
+          <p class="cd-story-card__text">
+            <strong>ChocoDelight</strong> began with one sweet obsession &mdash; turning
+            simple cravings into joyful, shareable little moments.
+          </p>
+
+          <p class="cd-story-card__text">
+            Handcrafted in small batches by Sonal, every bar, truffle, smash heart, and
+            festive bite is tempered, filled, drizzled, and wrapped with care. Because
+            real chocolate should feel playful, personal, and genuinely made with love.
+          </p>
+
+          <ul class="cd-story-rows" aria-label="What makes ChocoDelight special">
+            <li>
+              <span class="cd-story-rows__label">Small Batches</span>
+              <span class="cd-story-rows__val">Handcrafted with love</span>
+            </li>
+            <li>
+              <span class="cd-story-rows__label">Flavor Play</span>
+              <span class="cd-story-rows__val">Pista, Rose, Berry &amp; More</span>
+            </li>
+            <li>
+              <span class="cd-story-rows__label">Made Personal</span>
+              <span class="cd-story-rows__val">Custom boxes &amp; notes</span>
+            </li>
+            <li>
+              <span class="cd-story-rows__label">Always Joyful</span>
+              <span class="cd-story-rows__val">Festivals &amp; every mood</span>
+            </li>
+          </ul>
+
+          <p class="cd-story-card__sign">With love, Sonal &hearts;</p>
+        </article>
+
+        <!-- Right: Large Organic Wavy-Framed Real Brand Photograph -->
+        <div class="cd-about__media">
+          <svg class="cd-about__media-svg" viewBox="-18 -18 756 648" preserveAspectRatio="xMidYMid meet" role="img"
+            aria-label="Handmade box of nutty milk, white, and dark chocolate cigars crafted by ChocoDelight">
+            <defs>
+              <clipPath id="cd-about-wave-clip">
+                <path
+                  d="M58,86 C158,52 252,102 360,64 C478,22 574,6 648,54 C702,88 708,180 688,284 C670,378 700,470 642,534 C578,602 456,554 338,572 C226,588 124,606 60,552 C10,510 22,400 22,296 C22,190 6,104 58,86 Z" />
+              </clipPath>
+            </defs>
+
+            <!-- Thick organic warm caramel-blush border (echoes Pinecone's wavy frame) -->
+            <path
+              d="M42,72 C152,32 254,84 366,44 C490,0 594,-10 672,40 C724,74 728,176 708,288 C690,390 722,486 658,554 C588,628 458,578 334,594 C216,610 108,628 42,568 C-10,520 4,404 4,296 C4,186 -12,92 42,72 Z"
+              fill="#ECC0AE" />
+
+            <!-- Real @chocoladelight signature chocolate box photograph clipped smoothly -->
+            <g clip-path="url(#cd-about-wave-clip)">
+              <image href="assets/images/products/chocolate-cigars-box.png" x="0" y="0" width="720" height="600"
+                preserveAspectRatio="xMidYMid slice" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seamless Organic Top Wave: About (#FFFFFF) -> Box Builder (#FDE5EC) -->
+    <svg
+      class="cd-box-wave-top"
+      viewBox="0 0 1440 84"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        d="M0,48 C250,6 520,80 830,38 C1100,2 1290,62 1440,34 L1440,84 L0,84 Z"
+        fill="#FDE5EC"
+      />
+    </svg>
+
+    <!-- ===================================================================
+         CREATE YOUR OWN BOX (Inspired by doe.co.nz/collections/create-your-own)
+         100% ChocoDelight chocolates, flavours, live box preview & cart sync
+         =================================================================== -->
+    <section class="cd-builder" id="custom-box" aria-label="Create your own chocolate box">
+      <div class="cd-builder__inner">
+        <div class="cd-builder__head">
+          <h2 class="cd-builder__title">
+            Create Your <em>Own Box</em>
+          </h2>
+          <p class="cd-builder__sub">
+            Pick your favourite homemade bars, truffles, hearts &amp; festive bites. Adjust quantities live, tuck in a sweet note, and add your custom box to bag.
+          </p>
+
+          <div class="cd-size-pills" role="group" aria-label="Choose box size">
+            <button type="button" class="cd-size-pill" data-size="6" aria-pressed="false">
+              <span>Box of 6</span>
+              <small>Mini Treat</small>
+            </button>
+            <button type="button" class="cd-size-pill is-active" data-size="9" aria-pressed="true">
+              <span>Box of 9</span>
+              <small>Classic Gift</small>
+            </button>
+            <button type="button" class="cd-size-pill" data-size="12" aria-pressed="false">
+              <span>Box of 12</span>
+              <small>Party Hamper</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="cd-builder__layout">
+          <!-- Left: Actual ChocoDelight Chocolate Grid -->
+          <div>
+            <div class="cd-filter-bar" role="group" aria-label="Filter chocolates by category">
+              <button type="button" class="cd-filter-btn is-active" data-filter="all" aria-pressed="true">All Treats</button>
+              <button type="button" class="cd-filter-btn" data-filter="bars" aria-pressed="false">Bars &amp; Barks</button>
+              <button type="button" class="cd-filter-btn" data-filter="truffles" aria-pressed="false">Truffles &amp; Bites</button>
+              <button type="button" class="cd-filter-btn" data-filter="hearts" aria-pressed="false">Hearts</button>
+              <button type="button" class="cd-filter-btn" data-filter="festive" aria-pressed="false">Festive</button>
+            </div>
+
+            <div class="cd-prod-grid" id="cd-prod-grid" aria-live="polite"></div>
+          </div>
+
+          <!-- Right: Sticky Live Box Preview Panel -->
+          <aside class="cd-box-panel" id="cd-box-panel" aria-label="Your custom box preview">
+            <div class="cd-box-panel__head">
+              <h3 class="cd-box-panel__title">Your Sweet Box</h3>
+              <button type="button" class="cd-box-panel__clear" id="cd-box-clear" disabled>Clear all</button>
+            </div>
+
+            <div class="cd-progress-wrap">
+              <div class="cd-progress-meta">
+                <strong id="cd-box-count-text">0 / 9 picked</strong>
+                <span id="cd-box-status-text">9 spots left</span>
+              </div>
+              <div class="cd-progress" role="presentation">
+                <div class="cd-progress__bar" id="cd-progress-bar"></div>
+              </div>
+            </div>
+
+            <div class="cd-gift-box">
+              <div class="cd-gift-box__grid" id="cd-gift-box-grid"></div>
+            </div>
+
+            <!-- Optional Personalised Message Card -->
+            <div class="cd-note-card">
+              <button
+                type="button"
+                class="cd-note-toggle"
+                id="cd-note-toggle"
+                aria-expanded="false"
+                aria-controls="cd-note-body"
+              >
+                <span>+ Add a gift message card</span>
+                <small>Free</small>
+              </button>
+              <div class="cd-note-body" id="cd-note-body" hidden>
+                <label for="cd-note-input" class="sr-only">Write your personalised gift message</label>
+                <textarea
+                  id="cd-note-input"
+                  class="cd-note-input"
+                  maxlength="120"
+                  placeholder="Write a sweet note for the ribbon card..."
+                ></textarea>
+                <div class="cd-note-meta">
+                  <span>Printed in cute script on cream card</span>
+                  <span id="cd-note-count">0/120</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cd-box-summary">
+              <span class="cd-box-summary__label">Running Total</span>
+              <span class="cd-box-summary__total" id="cd-box-total">&#8377;0</span>
+            </div>
+            <p class="cd-box-hint" id="cd-box-hint">Pick at least 1 treat to build your box.</p>
+
+            <button type="button" class="cd-review-btn" id="cd-review-btn" disabled>
+              Review &amp; Add to Bag
+            </button>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Seamless bottom wave into clean white for the next section -->
+      <svg
+        class="cd-builder__wave-bottom"
+        viewBox="0 0 1440 76"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <path
+          d="M0,38 C280,74 560,6 880,42 C1140,70 1310,20 1440,36 L1440,76 L0,76 Z"
+          fill="#FFFFFF"
+        />
+      </svg>
+    </section>
+
+    <!-- ===================================================================
+         HONEYBEAR-MATCHED INSTAGRAM SECTION
+         Exact layout, proportions, spacing & alignment of Honeybear reference
+         =================================================================== -->
+    <section class="cd-ig" id="instagram" aria-label="Follow ChocoDelight on Instagram">
+      <!-- Two overlapping organic pastel shapes flush off right edge -->
+      <span class="cd-ig__blob cd-ig__blob--pink" aria-hidden="true"></span>
+      <span class="cd-ig__blob cd-ig__blob--peach" aria-hidden="true"></span>
+
+      <!-- Floating sprinkles fluttering down above the right-side product photo -->
+      <div class="cd-ig__sprinkles" aria-hidden="true">
+        <span class="cd-ig-sp cd-ig-sp--yellow" style="top: 6%; right: 32%; --sr: 76deg; animation-delay: -0.4s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--berry" style="top: 12%; right: 25%; --sr: -12deg; animation-delay: -1.4s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--yellow" style="top: 18%; right: 21%; --sr: 8deg; animation-delay: -2.1s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--sky" style="top: 30%; right: 35%; --sr: 68deg; animation-delay: -0.9s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--mint" style="top: 26%; right: 11%; --sr: -72deg; animation-delay: -2.8s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--pink" style="top: 40%; right: 29%; --sr: 24deg; animation-delay: -1.7s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--cocoa" style="top: 38%; right: 17%; --sr: -32deg; animation-delay: -3.2s;"></span>
+        <span class="cd-ig-sp cd-ig-sp--yellow" style="top: 48%; right: 8%; --sr: -18deg; animation-delay: -2.4s;"></span>
+      </div>
+
+      <div class="cd-ig__stage">
+        <!-- Left Area: Top-Left Heading + 5 Square Thumbnails + Centered @handle -->
+        <div class="cd-ig__left">
+          <h2 class="cd-ig__heading">
+            <span>Follow us on</span>
+            <em>Instagram</em>
+          </h2>
+
+          <div class="cd-ig__strip" role="list" aria-label="Recent Instagram posts and reels">
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig-tile"
+              role="listitem"
+              aria-label="Watch chocolate modaks reel on Instagram"
+            >
+              <img src="assets/images/products/chocolate-modaks.png" alt="Handmade chocolate modaks" class="cd-ig-tile__img" loading="lazy" />
+              <span class="cd-ig-tile__shade" aria-hidden="true">
+                <svg class="cd-ig-tile__play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z" /></svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig-tile"
+              role="listitem"
+              aria-label="Watch chocolate-dipped strawberries reel on Instagram"
+            >
+              <img src="assets/images/products/dipped-strawberries.png" alt="White and dark chocolate dipped strawberries" class="cd-ig-tile__img" loading="lazy" />
+              <span class="cd-ig-tile__shade" aria-hidden="true">
+                <svg class="cd-ig-tile__play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z" /></svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig-tile"
+              role="listitem"
+              aria-label="Watch Love You red velvet smash heart reel on Instagram"
+            >
+              <img src="assets/images/products/red-love-smash-heart.png" alt="Red velvet geometric smash heart" class="cd-ig-tile__img" loading="lazy" />
+              <span class="cd-ig-tile__shade" aria-hidden="true">
+                <svg class="cd-ig-tile__play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z" /></svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig-tile"
+              role="listitem"
+              aria-label="Watch gold-heart dark smash heart reel on Instagram"
+            >
+              <img src="assets/images/products/gold-smash-heart.png" alt="Dark chocolate smash heart with tiny gold hearts" class="cd-ig-tile__img" loading="lazy" />
+              <span class="cd-ig-tile__shade" aria-hidden="true">
+                <svg class="cd-ig-tile__play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z" /></svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig-tile"
+              role="listitem"
+              aria-label="Watch cream-filled sprinkle truffles reel on Instagram"
+            >
+              <img src="assets/images/products/sprinkle-truffles.png" alt="Cream-filled dark chocolate truffles with sprinkles" class="cd-ig-tile__img" loading="lazy" />
+              <span class="cd-ig-tile__shade" aria-hidden="true">
+                <svg class="cd-ig-tile__play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5L8 5.5Z" /></svg>
+              </span>
+            </a>
+          </div>
+
+          <div class="cd-ig__handle-wrap">
+            <a
+              href="https://www.instagram.com/chocoladelight/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cd-ig__handle"
+            >
+              @chocoladelight
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Area: Single Large ChocoDelight Product Photo -->
+        <a
+          href="https://www.instagram.com/chocoladelight/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cd-ig__feature"
+          aria-label="Visit ChocoDelight on Instagram"
+        >
+          <img
+            src="assets/images/products/pink-dark-hearts.png"
+            alt="Layered pink and dark chocolate hearts topped with heart sprinkles by ChocoDelight"
+          />
+        </a>
+      </div>
+
+      <!-- Bottom-left rotating circular badge (exact Honeybear corner position) -->
+      <a href="#custom-box" class="cd-ig-stamp" aria-label="Order your sweet box now">
+        <svg class="cd-ig-stamp__ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <path id="cd-ig-circle-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+          </defs>
+          <text font-family="Fredoka, sans-serif" font-weight="700" font-size="11.5" fill="#E67696" letter-spacing="1.4">
+            <textPath href="#cd-ig-circle-path" startOffset="0%">
+              Order your sweet box now &#8226; Order your sweet
+            </textPath>
+          </text>
+        </svg>
+        <img
+          src="assets/images/products/mendiants-ribbon.png"
+          alt=""
+          class="cd-ig-stamp__img"
+          width="68"
+          height="68"
+        />
+      </a>
+
+      <!-- Bottom-center short brand caption (exact Honeybear footer caption placement) -->
+      <p class="cd-ig__caption">
+        <span>ChocoDelight &mdash; Homemade Chocolates Made with Love</span>
+        <span>Custom hampers &amp; festive boxes &middot; Bombay based</span>
+      </p>
+    </section>
+
+    <!-- Seamless Organic Bridge: Instagram (#FFFFFF) -> Dusty Rose Footer (#D96E8A) -->
+    <svg
+      class="cd-footer-bridge"
+      viewBox="0 0 1440 96"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <path
+        d="M0,56 C240,12 520,88 830,42 C1100,4 1290,64 1440,36 L1440,96 L0,96 Z"
+        fill="#D96E8A"
+      />
+    </svg>
+
+    <!-- ===================================================================
+         DOE-INSPIRED SCROLL-DRIVEN WAVY REVEAL FOOTER
+         Zero green — warm dusty rose, blush, vanilla cream & cocoa brown
+         Exact 4-frame progressive scroll-scrubbed wave mask reveal
+         =================================================================== -->
+    <footer class="cd-footer-track" id="contact" aria-label="ChocoDelight footer">
+      <div class="cd-footer-stage">
+        <!-- Dynamic SVG clipPath definition updated 1:1 on scroll -->
+        <svg class="cd-footer-defs" aria-hidden="true">
+          <defs>
+            <clipPath id="cd-footer-wave-clip" clipPathUnits="objectBoundingBox">
+              <path
+                id="cd-footer-clip-path"
+                d="M 0 0.88 C 0.05 0.80, 0.11 0.80, 0.16 0.91 C 0.22 0.94, 0.28 0.77, 0.36 0.77 C 0.45 0.77, 0.49 0.93, 0.57 0.93 C 0.65 0.93, 0.71 0.82, 0.79 0.82 C 0.86 0.82, 0.90 0.91, 0.95 0.91 C 0.98 0.91, 1 0.85, 1 0.85 L 1 1.2 L 0 1.2 Z"
+              />
+            </clipPath>
+          </defs>
+        </svg>
+
+        <!-- Subtle floating cream, blush & cocoa sprinkles -->
+        <div class="cd-ft-sprinkles" aria-hidden="true">
+          <span class="cd-ft-sp cd-ft-sp--cream" style="top: 14%; left: 10%; transform: rotate(-28deg);"></span>
+          <span class="cd-ft-sp cd-ft-sp--blush" style="top: 22%; left: 46%; transform: rotate(22deg);"></span>
+          <span class="cd-ft-sp cd-ft-sp--cocoa" style="top: 16%; right: 14%; transform: rotate(-18deg);"></span>
+          <span class="cd-ft-sp cd-ft-sp--blush" style="bottom: 24%; left: 18%; transform: rotate(36deg);"></span>
+          <span class="cd-ft-sp cd-ft-sp--cream" style="bottom: 28%; right: 22%; transform: rotate(-32deg);"></span>
+          <span class="cd-ft-sp cd-ft-sp--cocoa" style="bottom: 18%; right: 8%; transform: rotate(15deg);"></span>
+        </div>
+
+        <!-- Subtle rising organic contour stroke locked to the exact clip wave -->
+        <svg
+          class="cd-footer-ridge"
+          viewBox="0 0 1440 900"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            id="cd-footer-ridge-path"
+            d="M -20 792 C 72 720, 158 720, 230 819 C 317 846, 403 693, 518 693 C 648 693, 706 837, 821 837 C 936 837, 1022 738, 1138 738 C 1238 738, 1296 819, 1368 819 C 1411 819, 1460 765, 1460 765"
+            fill="none"
+            stroke="rgba(84, 35, 20, 0.16)"
+            stroke-width="3.5"
+            stroke-linecap="round"
+          />
+        </svg>
+
+        <!-- Progressively Unmasked Footer Content -->
+        <div class="cd-footer-reveal">
+          <div class="cd-footer__inner">
+            <!-- Left: 3 Navigation Columns with Cute Line-Art Chocolate/Candy Icons -->
+            <div class="cd-footer__cols">
+              <!-- Column 1: Explore -->
+              <div class="cd-footer__col">
+                <svg class="cd-footer__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="11" y="7" width="26" height="34" rx="4" />
+                  <line x1="24" y1="7" x2="24" y2="25" />
+                  <line x1="11" y1="16" x2="37" y2="16" />
+                  <path d="M11 26 L17 22 L24 27 L31 22 L37 26" />
+                </svg>
+                <h3 class="cd-footer__heading">Explore</h3>
+                <ul class="cd-footer__list">
+                  <li><a href="#shop">All Chocolates</a></li>
+                  <li><a href="#custom-box">Create Your Own Box</a></li>
+                  <li><a href="#about">About Us</a></li>
+                  <li><a href="#festive">Festive Hampers</a></li>
+                </ul>
+              </div>
+
+              <!-- Column 2: Information -->
+              <div class="cd-footer__col">
+                <svg class="cd-footer__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 24 L5 16 L8 24 L5 32 Z" />
+                  <path d="M34 24 L43 16 L40 24 L43 32 Z" />
+                  <rect x="14" y="14" width="20" height="20" rx="10" />
+                  <path d="M21 15 C24 21 22 27 19 33" />
+                  <path d="M28 15 C31 21 29 27 26 33" />
+                </svg>
+                <h3 class="cd-footer__heading">Information</h3>
+                <ul class="cd-footer__list">
+                  <li><a href="#brand-message">Our Promise</a></li>
+                  <li><a href="#custom-box">Custom Orders</a></li>
+                  <li><a href="#instagram">Menu &amp; Drops</a></li>
+                  <li><a href="#home">Back to Top</a></li>
+                </ul>
+              </div>
+
+              <!-- Column 3: Connect -->
+              <div class="cd-footer__col">
+                <svg class="cd-footer__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M24 39 C11 30 6 22 8 15 C10 8 18 7 22 12 L24 14 L26 12 C30 7 38 8 40 15 C42 22 37 30 24 39 Z" />
+                  <circle cx="19" cy="18" r="1.4" fill="currentColor" stroke="none" />
+                  <circle cx="29" cy="20" r="1.4" fill="currentColor" stroke="none" />
+                  <circle cx="24" cy="26" r="1.4" fill="currentColor" stroke="none" />
+                </svg>
+                <h3 class="cd-footer__heading">Connect</h3>
+                <ul class="cd-footer__list">
+                  <li><a href="https://www.instagram.com/chocoladelight/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                  <li><a href="https://www.instagram.com/chocoladelight/" target="_blank" rel="noopener noreferrer">@chocoladelight</a></li>
+                  <li><a href="https://www.instagram.com/sonalgehlot05/" target="_blank" rel="noopener noreferrer">@sonalgehlot05</a></li>
+                  <li><a href="#instagram">Customer Diaries</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right: Newsletter Form (Name + Email pills + Cream Subscribe ->) -->
+            <div class="cd-footer__newsletter">
+              <h3 class="cd-footer__nl-title">Stay Up To Date:</h3>
+              <p class="cd-footer__nl-sub">Sweet drops, festive pre-orders &amp; custom hamper news.</p>
+
+              <form class="cd-footer__form" id="cd-footer-form" novalidate>
+                <div class="cd-footer__inputs">
+                  <label for="cd-ft-name" class="sr-only">Your name</label>
+                  <input
+                    type="text"
+                    id="cd-ft-name"
+                    class="cd-footer__input"
+                    placeholder="Name"
+                    autocomplete="name"
+                  />
+                  <label for="cd-ft-email" class="sr-only">Your email address</label>
+                  <input
+                    type="email"
+                    id="cd-ft-email"
+                    class="cd-footer__input"
+                    placeholder="Email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <button type="submit" class="cd-footer__submit">
+                  <span>Subscribe</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="13 6 19 12 13 18" />
+                  </svg>
+                </button>
+                <p class="cd-footer__nl-msg" id="cd-ft-msg" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Hairline Divider & Copyright (always anchored at bottom) -->
+        <div class="cd-footer__bar">
+          <div class="cd-footer__bar-inner">
+            <span>&copy; 2026 ChocoDelight. All rights reserved.</span>
+            <span>Handmade with love in Bombay &middot; <a href="https://www.instagram.com/chocoladelight/" target="_blank" rel="noopener noreferrer">@chocoladelight</a></span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Review & Add-to-Bag Modal -->
+    <div
+      class="cd-modal-wrap"
+      id="cd-review-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cd-review-title"
+      aria-hidden="true"
+    >
+      <div class="cd-modal">
+        <div class="cd-modal__head">
+          <div>
+            <h3 class="cd-modal__title" id="cd-review-title">Review Your Box</h3>
+            <p id="cd-review-size-label" style="margin: 2px 0 0; font-size: 0.82rem; font-weight: 700; color: #7B4432;"></p>
+          </div>
+          <button
+            type="button"
+            class="cd-sticker cd-btn cd-btn--icon cd-btn--sm"
+            id="cd-review-close"
+            aria-label="Close review modal"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="cd-modal__body">
+          <ul class="cd-review-list" id="cd-review-list"></ul>
+
+          <div class="cd-review-note" id="cd-review-note-wrap" hidden>
+            <small>Personalised Message Card</small>
+            <p id="cd-review-note-text"></p>
+          </div>
+        </div>
+
+        <div class="cd-modal__foot">
+          <div class="cd-box-summary" style="border-top: none; padding-top: 0;">
+            <span class="cd-box-summary__label">Box Total (incl. ribbon wrap)</span>
+            <span class="cd-box-summary__total" id="cd-review-total">&#8377;0</span>
+          </div>
+          <button type="button" class="cd-review-btn" id="cd-confirm-add">
+            Add Box to Bag &hearts;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Sticky Floating Summary Bar -->
+    <div class="cd-mobile-box-bar" id="cd-mobile-box-bar">
+      <div class="cd-mobile-box-bar__info">
+        <span class="cd-mobile-box-bar__count" id="cd-mobile-bar-count">0/9 in your box</span>
+        <span class="cd-mobile-box-bar__total" id="cd-mobile-bar-total">&#8377;0</span>
+      </div>
+      <button type="button" class="cd-mobile-box-bar__btn" id="cd-mobile-bar-btn">
+        View Box &rarr;
+      </button>
+    </div>
+
+    <!-- Toast Feedback -->
+    <div class="cd-toast" id="cd-toast" role="status" aria-live="polite"></div>
+  </main>
+
+  <script src="js/intro.js" defer></script>
+  <script src="js/navbar.js" defer></script>
+  <script src="js/brand-message.js" defer></script>
+  <script src="js/categories.js" defer></script>
+  <script src="js/box-builder.js" defer></script>
+  <script src="js/footer.js" defer></script>
+  <script src="js/menu-overlay.js" defer></script>
+
+  <!-- Fixed Bottom-Right Floating MENU Button -->
+  <button
+    type="button"
+    class="cd-fab-menu"
+    id="cd-fab-menu"
+    aria-haspopup="dialog"
+    aria-expanded="false"
+    aria-controls="cd-menu-overlay"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 6h16M4 12h16M4 18h10" />
+    </svg>
+    <span>Menu</span>
+  </button>
+
+  <!-- Dedicated Full-Screen "OUR MENU" Poster Overlay -->
+  <div
+    class="cd-menu-overlay"
+    id="cd-menu-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cd-menu-heading"
+    aria-hidden="true"
+  >
+    <button
+      type="button"
+      class="cd-menu-close"
+      id="cd-menu-close"
+      aria-label="Close menu"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+        <line x1="6" y1="6" x2="18" y2="18" />
+        <line x1="18" y1="6" x2="6" y2="18" />
+      </svg>
+    </button>
+
+    <div class="cd-menu-poster">
+      <!-- Top Checkerboard Border -->
+      <div class="cd-checker" aria-hidden="true"></div>
+
+      <!-- Split Cream / Photo Header with Central Real Logo Seal -->
+      <header class="cd-menu-head">
+        <div class="cd-menu-head__left">
+          <h2 class="cd-menu-head__title" id="cd-menu-heading">
+            <span>Our</span>
+            <span>Menu</span>
+          </h2>
+          <p class="cd-menu-head__sub">Small-Batch Homemade Treats</p>
+        </div>
+
+        <div class="cd-menu-seal" aria-hidden="true">
+          <img
+            src="assets/images/chocoladelight-logo-circle.png"
+            alt=""
+            width="118"
+            height="118"
+          />
+        </div>
+
+        <div class="cd-menu-head__right">
+          <img
+            src="assets/images/products/chocolate-cigars-box.png"
+            alt="Assorted handmade nutty chocolate cigars gift box by ChocoDelight"
+            loading="lazy"
+          />
+        </div>
+      </header>
+
+      <!-- Pastel-Pink Body with Subtle White Baking Doodles & 2-Col White Cards -->
+      <div class="cd-menu-body">
+        <div class="cd-menu-doodles" aria-hidden="true">
+          <!-- Whisk -->
+          <svg class="cd-menu-doodle cd-menu-doodle--whisk-l" viewBox="0 0 64 96" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <rect x="27" y="54" width="10" height="36" rx="5" />
+            <ellipse cx="32" cy="30" rx="16" ry="24" />
+            <ellipse cx="32" cy="30" rx="8" ry="24" />
+          </svg>
+          <!-- Apron -->
+          <svg class="cd-menu-doodle cd-menu-doodle--apron-l" viewBox="0 0 80 96" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M26 24 C26 10 54 10 54 24" />
+            <path d="M24 26 H56 L58 46 Q68 48 66 86 H14 Q12 48 22 46 Z" />
+            <rect x="28" y="58" width="24" height="14" rx="4" />
+          </svg>
+          <!-- Rolling pin -->
+          <svg class="cd-menu-doodle cd-menu-doodle--pin-l" viewBox="0 0 96 36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <rect x="20" y="9" width="56" height="18" rx="6" />
+            <path d="M6 18 H20 M76 18 H90" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="90" cy="18" r="3" />
+          </svg>
+          <!-- Mixing bowl -->
+          <svg class="cd-menu-doodle cd-menu-doodle--bowl-l" viewBox="0 0 88 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 24 H76 C74 46 60 56 44 56 C28 56 14 46 12 24 Z" />
+            <line x1="24" y1="56" x2="64" y2="56" />
+            <path d="M52 24 L68 6" />
+          </svg>
+          <!-- Right side mirrored doodles -->
+          <svg class="cd-menu-doodle cd-menu-doodle--apron-r" viewBox="0 0 80 96" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M26 24 C26 10 54 10 54 24" />
+            <path d="M24 26 H56 L58 46 Q68 48 66 86 H14 Q12 48 22 46 Z" />
+            <rect x="28" y="58" width="24" height="14" rx="4" />
+          </svg>
+          <svg class="cd-menu-doodle cd-menu-doodle--whisk-r" viewBox="0 0 64 96" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <rect x="27" y="54" width="10" height="36" rx="5" />
+            <ellipse cx="32" cy="30" rx="16" ry="24" />
+            <ellipse cx="32" cy="30" rx="8" ry="24" />
+          </svg>
+          <svg class="cd-menu-doodle cd-menu-doodle--bowl-r" viewBox="0 0 88 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 24 H76 C74 46 60 56 44 56 C28 56 14 46 12 24 Z" />
+            <line x1="24" y1="56" x2="64" y2="56" />
+            <path d="M52 24 L68 6" />
+          </svg>
+          <svg class="cd-menu-doodle cd-menu-doodle--pin-r" viewBox="0 0 96 36" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <rect x="20" y="9" width="56" height="18" rx="6" />
+            <path d="M6 18 H20 M76 18 H90" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="90" cy="18" r="3" />
+          </svg>
+        </div>
+
+        <div class="cd-menu-grid">
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Dry-Fruit Crunch Bar</h3>
+              <p class="cd-menu-card__desc">Hand-tempered chocolate generously studded with roasted almonds, cranberries &amp; coconut flakes.</p>
+              <span class="cd-menu-card__price">&#8377;160</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/nutty-bars-flatlay.png" alt="Dry-Fruit Crunch Bar" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Dark Pistachio Bark</h3>
+              <p class="cd-menu-card__desc">Snappy rich dark chocolate slab packed with crunchy roasted green pistachios in every bite.</p>
+              <span class="cd-menu-card__price">&#8377;140</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/pistachio-bark.png" alt="Dark Pistachio Bark" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Berry Cream Truffle</h3>
+              <p class="cd-menu-card__desc">Velvety dark chocolate shell wrapped around whipped pastel strawberry mousse filling.</p>
+              <span class="cd-menu-card__price">&#8377;95</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/berry-cream-truffle.png" alt="Berry Cream Truffle" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Royal Nut Mendiant</h3>
+              <p class="cd-menu-card__desc">Silky dark chocolate disc crowned with whole roasted almond, cashew &amp; crushed pista.</p>
+              <span class="cd-menu-card__price">&#8377;85</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/mendiants-ribbon.png" alt="Royal Nut Mendiant" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Layered Pink Heart</h3>
+              <p class="cd-menu-card__desc">Cute duo-layer strawberry &amp; dark chocolate heart finished with tiny pastel heart sprinkles.</p>
+              <span class="cd-menu-card__price">&#8377;95</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/pink-dark-hearts.png" alt="Layered Pink Heart" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Pearl Geo Heart</h3>
+              <p class="cd-menu-card__desc">Faceted pastel-pink chocolate heart brushed with white drizzle and delicate sugar pearls.</p>
+              <span class="cd-menu-card__price">&#8377;110</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/pink-geo-hearts.png" alt="Pearl Geo Heart" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Chocolate Modak</h3>
+              <p class="cd-menu-card__desc">Festive sculpted dark chocolate modaks available in classic, mango, orange &amp; pista flavours.</p>
+              <span class="cd-menu-card__price">&#8377;85</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/chocolate-modaks.png" alt="Chocolate Modak" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="cd-menu-card">
+            <div class="cd-menu-card__info">
+              <h3 class="cd-menu-card__name">Rose &amp; Pista Square</h3>
+              <p class="cd-menu-card__desc">Creamy white chocolate square infused with fragrant pink rose petals &amp; roasted pistachio.</p>
+              <span class="cd-menu-card__price">&#8377;100</span>
+            </div>
+            <div class="cd-menu-card__media">
+              <img src="assets/images/products/rose-pistachio-squares.png" alt="Rose and Pista Square" loading="lazy" />
+            </div>
+          </article>
+        </div>
+
+        <div class="cd-menu-cta-bar">
+          <a href="#custom-box" class="cd-menu-cta cd-menu-cta--berry" id="cd-menu-build-box">
+            Build Your Own Box &rarr;
+          </a>
+          <a
+            href="https://www.instagram.com/chocoladelight/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="cd-menu-cta"
+          >
+            Order on @chocoladelight
+          </a>
+        </div>
+      </div>
+
+      <!-- Matching Bottom Checkerboard Border -->
+      <div class="cd-checker" aria-hidden="true"></div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,571 @@
+/* ==========================================================================
+   Chocoladelight — Light Brand Message Section (Honeybear Reference Style)
+   - Airy pure-white & soft blush-cream canvas (ZERO solid brown background)
+   - Oversized organic pastel peach & blush blobs anchored to left/right edges
+   - Bold playful rounded display (Fredoka) + brush-script accents (Pacifico)
+   - Scattered cute chocolate bar, wrapped candy, cookies, heart bonbon &
+     sparkles drifting gently with scroll parallax
+   - Seamless transition straight out of the hero's organic white wave
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --msg-bg: #FFFFFF;
+  --msg-pink-bold: #D9577C;      /* High-contrast playful raspberry-pink */
+  --msg-pink-script: #EC7496;    /* Soft charming cursive rose */
+  --msg-cocoa-text: #6B3626;     /* Warm readable secondary copy */
+  --msg-cream: #F8E7CB;          /* Exact Chocoladelight logo cream */
+  --msg-blush: #FAD4DE;
+  --msg-font-display: 'Fredoka', ui-rounded, 'Nunito', system-ui, sans-serif;
+  --msg-font-script: 'Pacifico', 'Brush Script MT', cursive;
+}
+
+/* Scroll cue arrow sitting cleanly above the hero organic wave */
+.cd-hero__scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: clamp(106px, 11.5vw, 152px);
+  z-index: 7;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--hero-berry, #C42A58);
+  background: rgba(255, 248, 242, 0.78);
+  border: 2px solid rgba(196, 42, 88, 0.35);
+  transition: transform 200ms var(--cd-bounce), background-color 160ms var(--cd-smooth);
+  animation: cd-cue-bob 2.2s ease-in-out infinite;
+}
+
+.cd-hero__scroll-cue:hover {
+  background: #FFFFFF;
+  transform: scale(1.08);
+}
+
+.cd-hero__scroll-cue svg {
+  width: 20px;
+  height: 20px;
+}
+
+@keyframes cd-cue-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Layered Scroll-Driven Curtain Wipe Stage (Hero wipes up over Message)
+   - Stage height = 200dvh -> 100dvh of smooth curtain travel, then releases!
+   - Pin stays sticky at top: 0 for the full wipe with zero gaps/overflow
+   - Hero sits on top (z-index: 6, height: 100%, translates Y -> -100%)
+   - Message stays completely stationary underneath (z-index: 2)
+   -------------------------------------------------------------------------- */
+
+.cd-curtain-stage {
+  position: relative;
+  width: 100%;
+  height: 200vh;
+  height: 200dvh;
+  background-color: var(--msg-bg);
+}
+
+.cd-curtain-pin {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--msg-bg);
+  isolation: isolate;
+}
+
+.cd-curtain-pin > .cd-hero {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  width: 100%;
+  height: calc(100% + 1px);
+  min-height: calc(100% + 1px);
+  margin: 0;
+  border: 0;
+  overflow: hidden;
+  transform: translate3d(0, 0%, 0);
+  will-change: transform;
+}
+
+.cd-curtain-pin > .cd-message {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  border: 0;
+}
+
+/* Allow interactions to pass cleanly through Hero once fully wiped up */
+.cd-curtain-pin > .cd-hero.is-cleared {
+  pointer-events: none;
+}
+
+.cd-hero__inner {
+  will-change: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Light Airy Brand Message Section
+   -------------------------------------------------------------------------- */
+
+.cd-message {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  min-height: clamp(560px, 84svh, 760px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--msg-bg);
+  padding: clamp(68px, 10vw, 118px) clamp(20px, 5vw, 48px) clamp(118px, 13vw, 168px);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Oversized Organic Pastel Blobs (Honeybear reference depth) */
+.cd-msg-blobs {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.cd-msg-blob {
+  position: absolute;
+  height: auto;
+  will-change: transform;
+}
+
+.cd-msg-blob--left {
+  width: clamp(230px, 30vw, 430px);
+  left: clamp(-95px, -4vw, -30px);
+  top: clamp(20px, 8%, 70px);
+  opacity: 0.92;
+}
+
+.cd-msg-blob--right {
+  width: clamp(240px, 31vw, 450px);
+  right: clamp(-100px, -4vw, -28px);
+  bottom: clamp(18px, 6%, 64px);
+  opacity: 0.88;
+}
+
+/* --------------------------------------------------------------------------
+   Scattered Cute Chocolate, Candy & Cookie Illustrations
+   -------------------------------------------------------------------------- */
+
+.cd-msg-illustrations {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cd-msg-ill {
+  position: absolute;
+  display: block;
+  filter: drop-shadow(0 10px 16px rgba(91, 40, 23, 0.12));
+  will-change: transform;
+  animation: cd-ill-float 5.2s ease-in-out infinite;
+}
+
+.cd-msg-ill svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Balanced airy placement echoing Honeybear's asymmetrical charm */
+.cd-msg-ill--bar {
+  width: clamp(78px, 9.2vw, 128px);
+  top: 12%;
+  left: clamp(16px, 8vw, 118px);
+  --tilt: -14deg;
+  animation-delay: -0.6s;
+}
+
+.cd-msg-ill--candy {
+  width: clamp(86px, 10vw, 138px);
+  top: 15%;
+  right: clamp(14px, 7.5vw, 116px);
+  --tilt: 12deg;
+  animation-delay: -1.8s;
+}
+
+.cd-msg-ill--cookie {
+  width: clamp(76px, 8.8vw, 122px);
+  bottom: 18%;
+  left: clamp(24px, 11vw, 168px);
+  --tilt: 10deg;
+  animation-delay: -2.9s;
+}
+
+.cd-msg-ill--bonbon {
+  width: clamp(66px, 7.6vw, 104px);
+  top: 46%;
+  right: clamp(18px, 11.5vw, 178px);
+  --tilt: 14deg;
+  animation-delay: -1.2s;
+}
+
+.cd-msg-ill--choco-cookie {
+  width: clamp(68px, 7.8vw, 108px);
+  bottom: 15%;
+  right: clamp(24px, 6.5vw, 104px);
+  --tilt: -16deg;
+  animation-delay: -3.6s;
+}
+
+@keyframes cd-ill-float {
+  0%, 100% {
+    transform: translateY(var(--scroll-y, 0px)) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translateY(calc(var(--scroll-y, 0px) - 8px)) rotate(calc(var(--tilt, 0deg) + 4deg));
+  }
+}
+
+/* Tiny 4-point sparkles & pastel sprinkles */
+.cd-msg-spark {
+  position: absolute;
+  display: block;
+  opacity: 0.78;
+  will-change: transform;
+}
+
+.cd-msg-spark--1 {
+  width: 24px;
+  top: 26%;
+  left: 24%;
+}
+
+.cd-msg-spark--2 {
+  width: 20px;
+  bottom: 28%;
+  right: 24%;
+}
+
+.cd-msg-sprinkle {
+  position: absolute;
+  width: 18px;
+  height: 7px;
+  border-radius: 999px;
+  opacity: 0.8;
+}
+
+.cd-msg-sprinkle--1 {
+  top: 38%;
+  left: 16%;
+  background: #F48AA7;
+  transform: rotate(-28deg);
+}
+
+.cd-msg-sprinkle--2 {
+  top: 28%;
+  right: 22%;
+  background: #B8E2D0;
+  transform: rotate(24deg);
+}
+
+.cd-msg-sprinkle--3 {
+  bottom: 30%;
+  left: 25%;
+  background: #FBE6A2;
+  transform: rotate(18deg);
+}
+
+.cd-msg-sprinkle--4 {
+  bottom: 22%;
+  right: 17%;
+  background: #E5D4F7;
+  transform: rotate(-20deg);
+}
+
+/* --------------------------------------------------------------------------
+   Centered Bold + Script Brand Message (Honeybear Typography Rhythm)
+   -------------------------------------------------------------------------- */
+
+.cd-message__body {
+  position: relative;
+  z-index: 3;
+  max-width: 660px;
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(16px, 2.4vw, 24px);
+}
+
+.cd-message__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 16px 6px 8px;
+  border-radius: 999px;
+  background-color: #FFF4F7;
+  border: 2px solid var(--msg-blush);
+  font-family: var(--msg-font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--msg-pink-bold);
+  box-shadow: 0 4px 12px rgba(217, 87, 124, 0.1);
+}
+
+.cd-message__pill img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--msg-pink-bold);
+}
+
+.cd-message__quote {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--msg-font-display);
+  font-weight: 700;
+  font-size: clamp(2.35rem, 5.4vw, 4.1rem);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  color: var(--msg-pink-bold);
+}
+
+.cd-message__line {
+  display: block;
+  opacity: 0.12;
+  transform: translateY(24px);
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 640ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+.cd-message__line.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Charming Honeybear-style script/cursive contrast words */
+.cd-message__script {
+  font-family: var(--msg-font-script);
+  font-weight: 400;
+  font-size: 1.08em;
+  line-height: 1.24;
+  color: var(--msg-pink-script);
+  padding-inline: 0.1em;
+}
+
+.cd-message__sub {
+  margin: 4px auto 0;
+  max-width: 38ch;
+  font-family: var(--cd-font-body, 'Nunito', sans-serif);
+  font-size: clamp(0.98rem, 1.35vw, 1.12rem);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--msg-cocoa-text);
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1) 200ms,
+    transform 620ms cubic-bezier(0.22, 1, 0.36, 1) 200ms;
+}
+
+.cd-message__sub strong {
+  color: var(--msg-pink-bold);
+  font-style: normal;
+}
+
+.cd-message__sub.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Seamless Organic Bottom Wave into soft blush-cream (#FEF3F6) */
+.cd-message__bottom-wave {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -1px;
+  width: calc(100% + 2px);
+  height: clamp(54px, 7vw, 96px);
+  display: block;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Layout
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 960px) {
+  .cd-msg-ill--bar {
+    left: 22px;
+    top: 8%;
+  }
+
+  .cd-msg-ill--candy {
+    right: 20px;
+    top: 9%;
+  }
+
+  .cd-msg-ill--bonbon {
+    display: none;
+  }
+
+  .cd-msg-ill--cookie {
+    left: 24px;
+    bottom: 14%;
+  }
+
+  .cd-msg-ill--choco-cookie {
+    right: 24px;
+    bottom: 14%;
+  }
+
+  .cd-msg-spark,
+  .cd-msg-sprinkle--1,
+  .cd-msg-sprinkle--2 {
+    display: none;
+  }
+
+  .cd-hero__scroll-cue {
+    bottom: clamp(92px, 16vw, 134px);
+    width: 36px;
+    height: 36px;
+    margin-left: -18px;
+  }
+}
+
+/* Mobile: keep curtain wipe buttery smooth with tighter hero spacing */
+@media (max-width: 900px) {
+  .cd-curtain-pin > .cd-hero {
+    min-height: 100%;
+    padding-top: calc(var(--cd-tile-h) + 26px);
+    padding-bottom: clamp(86px, 14vw, 128px);
+  }
+
+  .cd-curtain-pin > .cd-hero .cd-hero__inner {
+    gap: clamp(18px, 3vh, 30px);
+  }
+
+  .cd-curtain-pin > .cd-hero .cd-plate-stage {
+    width: min(74vw, 310px);
+  }
+
+  .cd-curtain-pin > .cd-hero .cd-hero__title {
+    font-size: clamp(2.45rem, 9.2vw, 3.85rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .cd-message {
+    min-height: 100%;
+    padding-top: 56px;
+    padding-bottom: 92px;
+  }
+
+  .cd-message__quote {
+    font-size: clamp(2rem, 10.5vw, 2.75rem);
+  }
+
+  .cd-msg-blob--left {
+    width: 190px;
+    left: -72px;
+    top: 10px;
+  }
+
+  .cd-msg-blob--right {
+    width: 190px;
+    right: -76px;
+    bottom: 24px;
+  }
+
+  .cd-msg-ill--bar {
+    width: 62px;
+    top: 5%;
+    left: 14px;
+  }
+
+  .cd-msg-ill--candy {
+    width: 68px;
+    top: 6%;
+    right: 14px;
+  }
+
+  .cd-msg-ill--cookie {
+    width: 60px;
+    bottom: 12%;
+    left: 18px;
+  }
+
+  .cd-msg-ill--choco-cookie {
+    width: 58px;
+    bottom: 12%;
+    right: 18px;
+  }
+
+  .cd-msg-sprinkle--3,
+  .cd-msg-sprinkle--4 {
+    display: none;
+  }
+
+  .cd-hero__scroll-cue {
+    bottom: 84px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-curtain-stage {
+    height: auto !important;
+  }
+
+  .cd-curtain-pin {
+    position: relative !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .cd-curtain-pin > .cd-hero,
+  .cd-curtain-pin > .cd-message {
+    position: relative !important;
+    inset: auto !important;
+    height: auto !important;
+    transform: none !important;
+  }
+
+  .cd-hero__scroll-cue,
+  .cd-msg-ill {
+    animation: none !important;
+  }
+
+  .cd-message__line,
+  .cd-message__sub {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

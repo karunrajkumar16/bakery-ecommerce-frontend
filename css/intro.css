@@ -1,0 +1,402 @@
+/* ==========================================================================
+   Chocoladelight — Playful Brand-Intro Animation
+   Inspired by https://www.pineconebakeshop.com/ (attached screenshot)
+   - Soft pastel-pink sketchbook canvas with cocoa & berry line-art doodles
+   - Oversized chunky animated wordmark ("CHOCODELIGHT")
+   - Real Chocoladelight logo reveal + tagline
+   - Seamless scalloped curtain slide-up transition into the homepage
+   ========================================================================== */
+
+:root {
+  --intro-bg: #FDE7ED;          /* Soft blush sketchbook canvas */
+  --intro-bg-warm: #FFF3F6;     /* Gentle center lift */
+  --intro-cocoa: #542314;       /* Hand-drawn chocolate ink */
+  --intro-berry: #C42A58;       /* Signature Chocoladelight berry accent */
+  --intro-pink: #F06E92;        /* Playful pastel pink fill */
+  --intro-pink-soft: #FAC2CA;   /* Hero blend pink */
+  --intro-cream: #F8E7CB;       /* Exact logo cream */
+  --intro-font-groovy: 'Bagel Fat One', 'Fredoka', ui-rounded, system-ui, sans-serif;
+}
+
+/* Lock scroll cleanly while intro curtain covers viewport */
+body.is-intro-active {
+  overflow: hidden;
+}
+
+.cd-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(20px, 4vw, 48px);
+  background-color: var(--intro-bg);
+  background-image:
+    radial-gradient(circle at 50% 48%, var(--intro-bg-warm) 0%, var(--intro-bg) 68%, #FBD6E0 100%);
+  transform: translateY(0);
+  transition: transform 920ms cubic-bezier(0.72, 0, 0.18, 1);
+  will-change: transform;
+}
+
+/* Smooth Pinecone-style scalloped curtain lift revealing the hero beneath */
+.cd-intro.is-leaving {
+  transform: translateY(-108%);
+  pointer-events: none;
+}
+
+.cd-intro.is-done {
+  display: none;
+}
+
+/* Iconic repeating scalloped bottom edge (echoes Pinecone's bakery awning) */
+.cd-intro__scallop {
+  position: absolute;
+  left: -16px;
+  right: -16px;
+  bottom: -26px;
+  height: 28px;
+  background-repeat: repeat-x;
+  background-position: top center;
+  background-size: 44px 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='28' viewBox='0 0 44 28'%3E%3Cpath d='M0,0 L44,0 L44,6 A22,22 0 0 1 0,6 Z' fill='%23FBD6E0'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Scattered Hand-Drawn Doodle Field
+   (Chocolate bars, strawberries, cherries, bows, hearts, stars & word clouds)
+   -------------------------------------------------------------------------- */
+
+.cd-intro__doodles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cd-doodle-item {
+  position: absolute;
+  color: var(--intro-cocoa);
+  opacity: 0;
+  transform: translate(0, 14px) rotate(var(--tilt, 0deg)) scale(0.55);
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+
+.cd-doodle-item--berry {
+  color: var(--intro-berry);
+}
+
+.cd-doodle-item--pink {
+  color: var(--intro-pink);
+}
+
+.cd-doodle-item svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Pop-in + gentle continuous hand-drawn wiggle */
+.cd-intro.is-playing .cd-doodle-item {
+  animation:
+    cd-doodle-pop 560ms cubic-bezier(0.34, 1.56, 0.64, 1) var(--delay, 0ms) forwards,
+    cd-doodle-bob 3.6s ease-in-out calc(var(--delay, 0ms) + 580ms) infinite;
+}
+
+@keyframes cd-doodle-pop {
+  0% {
+    opacity: 0;
+    transform: translate(0, 18px) rotate(calc(var(--tilt, 0deg) - 14deg)) scale(0.45);
+  }
+  70% {
+    opacity: 0.96;
+    transform: translate(0, -3px) rotate(calc(var(--tilt, 0deg) + 4deg)) scale(1.06);
+  }
+  100% {
+    opacity: 0.92;
+    transform: translate(0, 0) rotate(var(--tilt, 0deg)) scale(1);
+  }
+}
+
+@keyframes cd-doodle-bob {
+  0%, 100% {
+    transform: translate(0, 0) rotate(var(--tilt, 0deg));
+  }
+  50% {
+    transform: translate(0, -7px) rotate(calc(var(--tilt, 0deg) + 5deg));
+  }
+}
+
+/* Doodle coordinates (balanced around the oversized central wordmark) */
+.cd-d1  { width: clamp(58px, 6.2vw, 88px);  top: 10%; left: 6%;   --tilt: -14deg; --delay: 80ms; }
+.cd-d2  { width: clamp(52px, 5.4vw, 76px);  top: 16%; left: 21%;  --tilt: 12deg;  --delay: 200ms; }
+.cd-d3  { width: clamp(68px, 7.2vw, 102px); top: 8%;  left: 44%;  --tilt: -6deg;  --delay: 140ms; }
+.cd-d4  { width: clamp(54px, 5.5vw, 78px);  top: 13%; right: 23%; --tilt: 15deg;  --delay: 260ms; }
+.cd-d5  { width: clamp(62px, 6.8vw, 96px);  top: 9%;  right: 6%;  --tilt: -11deg; --delay: 120ms; }
+.cd-d6  { width: clamp(46px, 4.6vw, 66px);  top: 36%; left: 4%;   --tilt: -18deg; --delay: 300ms; }
+.cd-d7  { width: clamp(52px, 5.2vw, 74px);  top: 35%; right: 5%;  --tilt: 16deg;  --delay: 320ms; }
+.cd-d8  { width: clamp(58px, 6vw, 86px);    bottom: 14%; left: 7%; --tilt: 11deg; --delay: 220ms; }
+.cd-d9  { width: clamp(48px, 4.8vw, 68px);  bottom: 20%; left: 25%; --tilt: -16deg; --delay: 340ms; }
+.cd-d10 { width: clamp(60px, 6.2vw, 88px);  bottom: 10%; left: 46%; --tilt: 7deg;  --delay: 180ms; }
+.cd-d11 { width: clamp(52px, 5.3vw, 74px);  bottom: 19%; right: 22%; --tilt: -9deg; --delay: 360ms; }
+.cd-d12 { width: clamp(64px, 6.8vw, 94px);  bottom: 12%; right: 6%; --tilt: 14deg; --delay: 240ms; }
+.cd-d13 { width: clamp(32px, 3vw, 44px);    top: 26%; left: 34%;  --tilt: 18deg;  --delay: 380ms; }
+.cd-d14 { width: clamp(30px, 2.8vw, 42px);  bottom: 27%; right: 34%; --tilt: -20deg; --delay: 400ms; }
+
+/* --------------------------------------------------------------------------
+   Center Stage: Real Logo Badge + Oversized Chunky Typography + Tagline
+   -------------------------------------------------------------------------- */
+
+.cd-intro__center {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: clamp(14px, 2.2vw, 24px);
+  max-width: 1180px;
+  width: 100%;
+}
+
+/* Real Chocoladelight Logo Badge Reveal */
+.cd-intro__logo-wrap {
+  position: relative;
+  width: clamp(82px, 9.5vw, 122px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  padding: 5px;
+  background-color: var(--intro-cream);
+  border: 3px solid var(--intro-cocoa);
+  box-shadow: 0 6px 0 rgba(84, 35, 20, 0.22), 0 14px 28px rgba(196, 42, 88, 0.16);
+  opacity: 0;
+  transform: scale(0.4) rotate(-14deg);
+}
+
+.cd-intro.is-playing .cd-intro__logo-wrap {
+  animation: cd-logo-bloom 700ms cubic-bezier(0.34, 1.56, 0.64, 1) 760ms forwards;
+}
+
+.cd-intro__logo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+@keyframes cd-logo-bloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-14deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.09) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-2deg);
+  }
+}
+
+/* Oversized Chunky Pinecone-Style Wordmark */
+.cd-intro__wordmark {
+  margin: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  justify-content: center;
+  font-family: var(--intro-font-groovy);
+  font-weight: 400;
+  font-size: clamp(2.65rem, 9.4vw, 8.2rem);
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+  color: var(--intro-cocoa);
+  text-shadow: 0 5px 0 rgba(240, 110, 146, 0.35);
+  user-select: none;
+}
+
+.cd-intro__wordmark .ch {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(44px) scale(0.65) rotate(var(--r, 0deg));
+  will-change: transform, opacity;
+}
+
+.cd-intro__wordmark .ch--berry {
+  color: var(--intro-berry);
+  text-shadow: 0 5px 0 rgba(84, 35, 20, 0.14);
+}
+
+.cd-intro.is-playing .cd-intro__wordmark .ch {
+  animation:
+    cd-letter-in 620ms cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i) * 48ms + 120ms) forwards,
+    cd-letter-wobble 2.8s ease-in-out calc(var(--i) * 70ms + 900ms) infinite;
+}
+
+@keyframes cd-letter-in {
+  0% {
+    opacity: 0;
+    transform: translateY(46px) scale(0.6) rotate(calc(var(--r, 0deg) - 10deg));
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-8px) scale(1.06) rotate(calc(var(--r, 0deg) + 3deg));
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(var(--r, 0deg));
+  }
+}
+
+@keyframes cd-letter-wobble {
+  0%, 100% {
+    transform: translateY(0) rotate(var(--r, 0deg));
+  }
+  50% {
+    transform: translateY(-5px) rotate(calc(var(--r, 0deg) + 2deg));
+  }
+}
+
+/* Catchy Tagline Reveal */
+.cd-intro__tagline {
+  margin: 4px 0 0;
+  font-family: var(--cd-font-display);
+  font-size: clamp(1.05rem, 2.15vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--intro-berry);
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.cd-intro.is-playing .cd-intro__tagline {
+  animation: cd-tagline-in 640ms cubic-bezier(0.22, 1, 0.36, 1) 1180ms forwards;
+}
+
+@keyframes cd-tagline-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle decorative dotted pill divider */
+.cd-intro__sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 2px solid var(--intro-cocoa);
+  font-family: var(--cd-font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--intro-cocoa);
+  opacity: 0;
+  transform: translateY(12px) scale(0.94);
+}
+
+.cd-intro.is-playing .cd-intro__sub {
+  animation: cd-tagline-in 520ms cubic-bezier(0.34, 1.56, 0.64, 1) 1420ms forwards;
+}
+
+/* Discreet Skip Intro Pill */
+.cd-intro__skip {
+  position: absolute;
+  right: clamp(16px, 3vw, 28px);
+  bottom: clamp(16px, 3vw, 26px);
+  z-index: 6;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--intro-cocoa);
+  background-color: rgba(255, 255, 255, 0.8);
+  color: var(--intro-cocoa);
+  font-family: var(--cd-font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 2px 3px 0 rgba(84, 35, 20, 0.22);
+  transition: transform 160ms var(--cd-bounce), background-color 140ms var(--cd-smooth);
+}
+
+.cd-intro__skip:hover {
+  background-color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.cd-intro__skip:active {
+  transform: translateY(1px);
+}
+
+/* Subtle homepage entrance polish when curtain lifts */
+body.intro-revealed .cd-hero__copy {
+  animation: cd-hero-pop 680ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cd-hero-pop {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive tweaks */
+@media (max-width: 720px) {
+  .cd-intro__wordmark {
+    font-size: clamp(2.15rem, 11.4vw, 3.6rem);
+  }
+
+  .cd-d2,
+  .cd-d4,
+  .cd-d6,
+  .cd-d7,
+  .cd-d9,
+  .cd-d11,
+  .cd-d13,
+  .cd-d14 {
+    width: clamp(32px, 10vw, 48px);
+  }
+
+  .cd-d6,
+  .cd-d7 {
+    display: none;
+  }
+
+  .cd-intro__tagline {
+    max-width: 22ch;
+    line-height: 1.25;
+  }
+}
+
+@media (max-width: 420px) {
+  .cd-intro__wordmark {
+    font-size: clamp(1.9rem, 11.5vw, 2.55rem);
+  }
+
+  .cd-d13,
+  .cd-d14 {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-intro {
+    display: none !important;
+  }
+  body.is-intro-active {
+    overflow: auto;
+  }
+}

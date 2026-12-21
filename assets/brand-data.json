@@ -1,0 +1,126 @@
+{
+  "brand": {
+    "name": "Chocoladelight",
+    "handle": "@chocoladelight",
+    "instagramUrl": "https://www.instagram.com/chocoladelight/",
+    "founder": "Sonal",
+    "founderHandle": "@sonalgehlot05",
+    "location": "Bombay (Mumbai), India",
+    "tagline": "Have your favorite homemade chocolates. Right here. Right now.",
+    "bioLines": [
+      "@sonalgehlot05",
+      "Have your favorite homemade chocolates",
+      "Right here. Right now.",
+      "All flavors available",
+      "Bombay based"
+    ],
+    "notesFromPosts": [
+      "Customise hampers available",
+      "Handmade with Love",
+      "Place your order via Instagram DM"
+    ],
+    "stats": {
+      "posts": 146,
+      "followers": 1173,
+      "following": 392
+    },
+    "highlights": [
+      "Customer Diaries (customerdia...)",
+      "Ganesh Chaturthi (chocolate modaks)",
+      "Orders",
+      "Reels / Memes",
+      "Menu Card",
+      "Diwali Special"
+    ],
+    "flavorsMentioned": [
+      "Pista flavour",
+      "Strawberry flavour",
+      "Mango flavour",
+      "Orange flavour",
+      "Rasmalai chocolate",
+      "Kunafa pistachio",
+      "Dark almond & cashew",
+      "Rose petal white chocolate",
+      "Oreo & KitKat truffle",
+      "Butterscotch",
+      "Cranberry & mixed dry fruit"
+    ],
+    "hashtags": [
+      "#instamood",
+      "#chocolatelover",
+      "#chocolate",
+      "#instadaily",
+      "#Mumbai"
+    ],
+    "colors": {
+      "logoCream": "#F8E7CB",
+      "logoCocoa": "#5B2817",
+      "cocoaDeep": "#431B0E",
+      "pastelPink": "#FAC2CA",
+      "berry": "#C42A58",
+      "buttonPink": "#F06E92",
+      "blushSoft": "#FDE7ED"
+    },
+    "logos": {
+      "circle": "assets/images/chocoladelight-logo-circle.png",
+      "wordmark": "assets/images/chocoladelight-wordmark.png"
+    }
+  },
+  "categories": [
+    {
+      "id": "bars-barks",
+      "title": "Signature Bars & Barks",
+      "description": "Hand-tempered chocolate bars, nutty barks, and dry-fruit squares.",
+      "products": [
+        { "name": "Nutty Chocolate Cigars Box", "image": "assets/images/products/chocolate-cigars-box.png" },
+        { "name": "Dark Pistachio Bark", "image": "assets/images/products/pistachio-bark.png" },
+        { "name": "Marbled Almond-Cranberry Bark", "image": "assets/images/products/marbled-bark.png" },
+        { "name": "Assorted Dry-Fruit Bars", "image": "assets/images/products/nutty-bars-flatlay.png" },
+        { "name": "Wrapped Fruit & Nut Bars", "image": "assets/images/products/fruit-nut-bars.png" },
+        { "name": "Dark Cashew & Almond Squares", "image": "assets/images/products/dark-almond-squares.png" }
+      ]
+    },
+    {
+      "id": "truffles-bites",
+      "title": "Truffles, Bonbons & Bites",
+      "description": "Rich ganache centers, berry cream truffles, mendiants, and dipped treats.",
+      "products": [
+        { "name": "Nutty Mendiants", "image": "assets/images/products/mendiants-ribbon.png" },
+        { "name": "Pastel-Drizzled Dark Truffles", "image": "assets/images/products/drizzle-truffles.png" },
+        { "name": "Berry Cream Truffle", "image": "assets/images/products/berry-cream-truffle.png" },
+        { "name": "Cocoa-Dusted & Sprinkle Truffles", "image": "assets/images/products/cocoa-truffles.png" },
+        { "name": "Molten Ganache Truffles", "image": "assets/images/products/ganache-truffles.png" },
+        { "name": "Cream-Filled Sprinkle Truffles", "image": "assets/images/products/sprinkle-truffles.png" },
+        { "name": "Roasted Almond Clusters", "image": "assets/images/products/almond-clusters.png" },
+        { "name": "Chocolate-Dipped Oreos", "image": "assets/images/products/chocolate-oreos.png" }
+      ]
+    },
+    {
+      "id": "hearts-smash",
+      "title": "Hearts & Smash Hearts",
+      "description": "Pastel geometric hearts and personalized smash hearts with mini hammers.",
+      "products": [
+        { "name": "Layered Pink & Dark Hearts", "image": "assets/images/products/pink-dark-hearts.png" },
+        { "name": "Pink Geometric Hearts", "image": "assets/images/products/pink-geo-hearts.png" },
+        { "name": "Love You Red Smash Heart", "image": "assets/images/products/red-love-smash-heart.png" },
+        { "name": "Gold-Heart Dark Smash Heart", "image": "assets/images/products/gold-smash-heart.png" },
+        { "name": "Confetti White Smash Heart", "image": "assets/images/products/sprinkle-smash-heart.png" },
+        { "name": "Caramel-Drizzled Hearts", "image": "assets/images/products/drizzled-hearts.png" }
+      ]
+    },
+    {
+      "id": "festive-gifting",
+      "title": "Festive Specials & Gifting",
+      "description": "Custom hampers, Ganesh Chaturthi modaks, Rakhi boxes, and gift jars.",
+      "products": [
+        { "name": "Chocolate Modaks", "image": "assets/images/products/chocolate-modaks.png" },
+        { "name": "Rose & Pistachio White Squares", "image": "assets/images/products/rose-pistachio-squares.png" },
+        { "name": "Handmade With Love Gift Jar", "image": "assets/images/products/handmade-jar.png" },
+        { "name": "Chocolate-Dipped Strawberry Cup", "image": "assets/images/products/dipped-strawberries.png" },
+        { "name": "Raksha Bandhan Gift Box", "image": "assets/images/products/rakhi-hamper-box.png" },
+        { "name": "Sprinkle Heart Gift Cup", "image": "assets/images/products/heart-sprinkle-cup.png" }
+      ]
+    }
+  ],
+  "sourceNote": "Compiled from the 14 full-page scrolled screenshots of instagram.com/chocoladelight inside Untitled document.docx. Web search returned no public indexed record for the handle, and live Chrome inspection requires remote debugging enabled."
+}

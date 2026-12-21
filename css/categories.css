@@ -1,0 +1,327 @@
+/* ==========================================================================
+   Chocoladelight — Product Categories Section (The Lil Whisk Reference)
+   Reference: https://lilwhisk.in/ (uploaded screenshot)
+   - Continues seamlessly from Brand Message's #FEF3F6 bottom organic wave
+   - Large, tall, rounded side-by-side image cards with edge-to-edge photos
+   - Clean signature small rounded white pill label at bottom-left
+   - Subtle playful hover lift, photo zoom & arrow reveal
+   - Responsive: 4 cols desktop -> 2x2 tablet -> swipeable cards on mobile
+   ========================================================================== */
+
+:root {
+  --cat-bg: #FEF3F6;           /* Exact match to Brand Message bottom wave */
+  --cat-berry: #C42A58;
+  --cat-pink: #D9577C;
+  --cat-pink-soft: #F7B1C4;
+  --cat-cocoa: #5B2817;
+  --cat-cocoa-soft: #7E4836;
+  --cat-pill-bg: #FFFFFF;
+}
+
+.cd-categories {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  background-color: var(--cat-bg);
+  padding: clamp(50px, 6.5vw, 84px) clamp(16px, 2.8vw, 32px) clamp(58px, 6.5vw, 90px);
+  overflow-x: clip;
+}
+
+.cd-categories__inner {
+  width: 100%;
+  max-width: 1460px;
+  margin-inline: auto;
+}
+
+/* Soft playful centered header matching Brand Message typography */
+.cd-categories__head {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(28px, 4vw, 46px);
+  position: relative;
+}
+
+.cd-categories__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 15px;
+  border-radius: 999px;
+  background-color: #FFFFFF;
+  border: 1.5px solid #F6CBD7;
+  font-family: var(--cd-font-display, 'Fredoka', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cat-pink);
+  box-shadow: 0 3px 10px rgba(217, 87, 124, 0.08);
+}
+
+.cd-categories__title {
+  margin: 0;
+  font-family: var(--cd-font-display, 'Fredoka', sans-serif);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.1;
+  color: var(--cat-cocoa);
+}
+
+.cd-categories__title em {
+  font-family: 'Pacifico', 'Brush Script MT', cursive;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--cat-pink);
+  font-size: 1.02em;
+  padding-inline: 0.08em;
+}
+
+.cd-categories__sub {
+  margin: 0;
+  max-width: 44ch;
+  font-size: clamp(0.94rem, 1.25vw, 1.05rem);
+  font-weight: 700;
+  color: var(--cat-cocoa-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Lil Whisk-Style Side-by-Side Rounded Image Cards
+   -------------------------------------------------------------------------- */
+
+.cd-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.4vw, 20px);
+}
+
+.cd-cat-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: clamp(20px, 2vw, 28px);
+  overflow: hidden;
+  background-color: #F7DDE4;
+  box-shadow: 0 10px 26px rgba(91, 40, 23, 0.09);
+  transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  isolation: isolate;
+}
+
+/* Very gentle bottom vignette strictly to keep crisp pill contrast */
+.cd-cat-card::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 36%;
+  background: linear-gradient(180deg, rgba(67, 27, 14, 0) 0%, rgba(67, 27, 14, 0.2) 100%);
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.72;
+  transition: opacity 240ms ease;
+}
+
+.cd-cat-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Signature Lil Whisk small white rounded pill label at bottom-left */
+.cd-cat-card__label {
+  position: absolute;
+  left: clamp(12px, 1.3vw, 18px);
+  bottom: clamp(12px, 1.3vw, 18px);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background-color: var(--cat-pill-bg);
+  color: #7D2643;
+  font-family: var(--cd-font-display, 'Fredoka', sans-serif);
+  font-size: clamp(0.86rem, 1vw, 0.96rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  box-shadow: 0 6px 16px rgba(67, 27, 14, 0.14);
+  transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 200ms ease,
+    color 200ms ease,
+    padding 240ms ease,
+    gap 240ms ease;
+}
+
+.cd-cat-card__arrow {
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  transition: width 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease;
+}
+
+.cd-cat-card__arrow svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* Tiny playful hover sparkle pinned top-right */
+.cd-cat-card__spark {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background-color: rgba(255, 255, 255, 0.88);
+  color: var(--cat-pink);
+  opacity: 0;
+  transform: scale(0.6) rotate(-18deg);
+  box-shadow: 0 4px 12px rgba(67, 27, 14, 0.12);
+  transition: opacity 220ms ease, transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.cd-cat-card__spark svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* Hover & Focus-Visible States */
+.cd-cat-card:hover,
+.cd-cat-card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 34px rgba(196, 42, 88, 0.18), 0 6px 14px rgba(91, 40, 23, 0.08);
+}
+
+.cd-cat-card:hover .cd-cat-card__img,
+.cd-cat-card:focus-visible .cd-cat-card__img {
+  transform: scale(1.06);
+}
+
+.cd-cat-card:hover .cd-cat-card__label,
+.cd-cat-card:focus-visible .cd-cat-card__label {
+  background-color: var(--cat-pink);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  gap: 6px;
+}
+
+.cd-cat-card:hover .cd-cat-card__arrow,
+.cd-cat-card:focus-visible .cd-cat-card__arrow {
+  width: 14px;
+  opacity: 1;
+}
+
+.cd-cat-card:hover .cd-cat-card__spark,
+.cd-cat-card:focus-visible .cd-cat-card__spark {
+  opacity: 1;
+  transform: scale(1) rotate(0deg);
+}
+
+/* Soft subtle scroll-in animation triggered by IntersectionObserver/CSS */
+.cd-cat-card.is-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.cd-cat-card.is-reveal.is-in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1) var(--cat-delay, 0ms),
+    transform 620ms cubic-bezier(0.22, 1, 0.36, 1) var(--cat-delay, 0ms),
+    box-shadow 260ms ease;
+}
+
+.cd-cat-card.is-reveal.is-in:hover {
+  transition-delay: 0ms;
+  transform: translateY(-6px);
+}
+
+/* Gentle bottom wave spacer ready for next section */
+.cd-categories__wave {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -1px;
+  width: calc(100% + 2px);
+  height: clamp(44px, 5.5vw, 76px);
+  display: block;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+  .cd-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .cd-cat-card {
+    aspect-ratio: 4 / 4.6;
+  }
+}
+
+/* Mobile: sleek swipeable side-by-side peek carousel (matches Lil Whisk feel) */
+@media (max-width: 600px) {
+  .cd-categories {
+    padding-inline: 0;
+    padding-top: 48px;
+    padding-bottom: 82px;
+  }
+
+  .cd-categories__head {
+    padding-inline: 20px;
+  }
+
+  .cd-cat-grid {
+    display: grid;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 78%;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 6px 20px 18px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .cd-cat-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cd-cat-card {
+    scroll-snap-align: start;
+    aspect-ratio: 4 / 5;
+    border-radius: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-cat-card,
+  .cd-cat-card__img,
+  .cd-cat-card__label,
+  .cd-cat-card__spark {
+    transition: none !important;
+  }
+
+  .cd-cat-card.is-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

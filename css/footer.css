@@ -1,0 +1,432 @@
+/* ==========================================================================
+   Chocoladelight — DOE-Inspired Scroll-Driven Wavy Reveal Footer
+   Matches all 4 uploaded reference screenshots sequentially:
+   - Frame 1: Delicate wave contour rests just above the copyright divider
+   - Frame 2: Organic wave rises, progressively unmasking links & Subscribe
+   - Frame 3: Column icons & headings emerge smoothly through the wave peaks
+   - Frame 4: Wave settles near top, revealing the full dusty-rose footer
+   Palette: Dusty rose, blush pink, vanilla cream & cocoa brown (ZERO green!)
+   ========================================================================== */
+
+:root {
+  --ft-rose: #D96E8A;           /* Warm dusty-rose primary footer canvas */
+  --ft-rose-deep: #CC607D;      /* Subtle layered undertone */
+  --ft-blush: #FAD4DE;          /* Soft blush highlight */
+  --ft-cream: #FFF7EE;          /* Warm vanilla cream text & outlines */
+  --ft-cream-soft: rgba(255, 247, 238, 0.82);
+  --ft-cocoa: #542314;          /* Rich cocoa text on Subscribe button */
+  --ft-wave-line: rgba(84, 35, 20, 0.16);
+}
+
+/* Smooth wave bridge from Instagram (#FFFFFF) -> Dusty Rose (#D96E8A) */
+.cd-footer-bridge {
+  width: 100%;
+  height: clamp(42px, 5vw, 68px);
+  display: block;
+  background-color: #FFFFFF;
+  margin-bottom: -1px;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Compact Content-Driven Footer with Scroll-Scrubbed Wavy Reveal
+   No empty sticky runway or giant pink void above content!
+   -------------------------------------------------------------------------- */
+
+.cd-footer-track {
+  position: relative;
+  width: 100%;
+  height: auto;
+  background-color: var(--ft-rose);
+  color: var(--ft-cream);
+}
+
+.cd-footer-stage {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background-color: var(--ft-rose);
+  background-image:
+    radial-gradient(ellipse 68% 60% at 50% 45%, rgba(250, 212, 222, 0.16) 0%, transparent 72%);
+  isolation: isolate;
+}
+
+/* --------------------------------------------------------------------------
+   Background Subtle Organic Wave Layer + Masked Foreground Layer
+   -------------------------------------------------------------------------- */
+
+/* Hidden SVG defining dynamic scroll-scrubbed wave clipPath */
+.cd-footer-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Decorative subtle cocoa contour line riding the exact rising wave edge */
+.cd-footer-ridge {
+  position: absolute;
+  left: -2%;
+  top: 0;
+  width: 104%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Gentle subtle sprinkles floating softly behind content */
+.cd-ft-sprinkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cd-ft-sp {
+  position: absolute;
+  width: 16px;
+  height: 5px;
+  border-radius: 999px;
+  opacity: 0.36;
+}
+
+.cd-ft-sp--cream { background-color: var(--ft-cream); }
+.cd-ft-sp--blush { background-color: var(--ft-blush); }
+.cd-ft-sp--cocoa { background-color: rgba(84, 35, 20, 0.45); }
+
+/* Masked Main Content Container (compact, positioned cleanly near top) */
+.cd-footer-reveal {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  padding: clamp(52px, 6.2vw, 76px) clamp(24px, 5vw, 72px) clamp(32px, 4vw, 48px);
+  /* Driven smoothly by js/footer.js — pixel-locked with .cd-footer-ridge */
+  clip-path: url(#cd-footer-wave-clip);
+  -webkit-clip-path: url(#cd-footer-wave-clip);
+  will-change: clip-path;
+}
+
+/* --------------------------------------------------------------------------
+   Footer Grid: 3 Navigation Columns Left + Newsletter Right
+   -------------------------------------------------------------------------- */
+
+.cd-footer__inner {
+  width: 100%;
+  max-width: 1360px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.95fr);
+  gap: clamp(36px, 5vw, 88px);
+  align-items: start;
+}
+
+.cd-footer__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 44px);
+}
+
+.cd-footer__col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  /* Subtle staggered micro-lift driven by scroll progress */
+  transform: translate3d(0, var(--col-y, 24px), 0);
+  will-change: transform;
+}
+
+/* Cute thin line-art chocolate/candy/cupcake icons above each column */
+.cd-footer__icon {
+  width: 38px;
+  height: 38px;
+  color: var(--ft-cream);
+  margin-bottom: 14px;
+  opacity: 0.95;
+}
+
+.cd-footer__heading {
+  margin: 0 0 14px;
+  font-family: 'Barlow Condensed', var(--cd-font-display, 'Fredoka', sans-serif);
+  font-weight: 800;
+  font-size: 1.08rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+
+.cd-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cd-footer__list a {
+  display: inline-block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ft-cream-soft);
+  transition: color 160ms ease, transform 180ms var(--cd-bounce);
+}
+
+.cd-footer__list a:hover,
+.cd-footer__list a:focus-visible {
+  color: #FFFFFF;
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   Right Column: Newsletter ("STAY UP TO DATE:")
+   Matches Doe's exact side-by-side Name/Email pills + white Subscribe ->
+   -------------------------------------------------------------------------- */
+
+.cd-footer__newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transform: translate3d(0, var(--nl-y, 32px), 0);
+  will-change: transform;
+}
+
+.cd-footer__nl-title {
+  margin: 0;
+  font-family: 'Barlow Condensed', var(--cd-font-display, 'Fredoka', sans-serif);
+  font-weight: 900;
+  font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  line-height: 1.05;
+}
+
+.cd-footer__nl-sub {
+  margin: -6px 0 2px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ft-cream-soft);
+}
+
+.cd-footer__form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cd-footer__inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cd-footer__input {
+  width: 100%;
+  height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1.6px solid rgba(255, 247, 238, 0.78);
+  background-color: rgba(255, 247, 238, 0.08);
+  color: #FFFFFF;
+  font-size: 0.92rem;
+  font-weight: 700;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.cd-footer__input::placeholder {
+  color: rgba(255, 247, 238, 0.78);
+  font-weight: 600;
+}
+
+.cd-footer__input:focus {
+  outline: none;
+  background-color: rgba(255, 247, 238, 0.18);
+  border-color: #FFFFFF;
+}
+
+.cd-footer__submit {
+  width: 100%;
+  height: 52px;
+  padding: 0 24px;
+  border-radius: 999px;
+  border: none;
+  background-color: var(--ft-cream);
+  color: var(--ft-cocoa);
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--cd-font-display, 'Fredoka', sans-serif);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 6px 18px rgba(84, 35, 20, 0.16);
+  transition: transform 220ms var(--cd-bounce), background-color 160ms ease, box-shadow 200ms ease;
+}
+
+.cd-footer__submit:hover {
+  background-color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(84, 35, 20, 0.22);
+}
+
+.cd-footer__submit:active {
+  transform: translateY(1px);
+}
+
+.cd-footer__submit svg {
+  width: 19px;
+  height: 19px;
+  transition: transform 220ms var(--cd-bounce);
+}
+
+.cd-footer__submit:hover svg {
+  transform: translateX(4px);
+}
+
+.cd-footer__nl-msg {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   Bottom Hairline Divider & Copyright (always anchored at bottom!)
+   -------------------------------------------------------------------------- */
+
+.cd-footer__bar {
+  position: relative;
+  z-index: 6;
+  width: 100%;
+  padding: 0 clamp(24px, 5vw, 72px) clamp(20px, 2.8vw, 30px);
+}
+
+.cd-footer__bar-inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-top: 18px;
+  border-top: 1.2px solid rgba(255, 247, 238, 0.45);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ft-cream-soft);
+}
+
+.cd-footer__bar a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cd-footer__bar a:hover {
+  color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 980px) {
+  .cd-footer__inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .cd-footer-reveal {
+    padding-top: 48px;
+    padding-bottom: 28px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cd-footer-track {
+    height: auto;
+  }
+
+  .cd-footer-stage {
+    position: relative;
+    height: auto;
+    min-height: 0;
+  }
+
+  .cd-footer-reveal {
+    position: relative;
+    inset: auto;
+    height: auto;
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+    padding: 52px 20px 32px;
+  }
+
+  .cd-footer-ridge {
+    display: none;
+  }
+
+  .cd-footer__cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+
+  .cd-footer__col:last-child {
+    grid-column: span 2;
+  }
+
+  .cd-footer__col,
+  .cd-footer__newsletter {
+    transform: none !important;
+  }
+
+  .cd-footer__inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .cd-footer__bar {
+    padding-inline: 20px;
+    padding-bottom: 24px;
+  }
+
+  .cd-footer__bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-footer-track {
+    height: auto;
+  }
+
+  .cd-footer-stage {
+    position: relative;
+    height: auto;
+    min-height: 0;
+  }
+
+  .cd-footer-reveal {
+    position: relative;
+    inset: auto;
+    height: auto;
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+  }
+
+  .cd-footer__col,
+  .cd-footer__newsletter {
+    transform: none !important;
+  }
+
+  .cd-footer-ridge {
+    display: none;
+  }
+}
